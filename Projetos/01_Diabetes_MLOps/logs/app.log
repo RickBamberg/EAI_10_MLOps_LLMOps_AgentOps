@@ -1,0 +1,444 @@
+2026-01-23 16:57:44 INFO     [app:81] Configuração de logging aplicada.
+2026-01-23 16:57:44 INFO     [app:20] Sistema de Logging Configurado.
+2026-01-23 16:58:08 INFO     [app:26] Modelo e pré-processador carregados com sucesso.
+2026-01-23 17:00:05 INFO     [app:81] Configuração de logging aplicada.
+2026-01-23 17:00:05 INFO     [app:20] Sistema de Logging Configurado.
+2026-01-23 17:00:07 INFO     [app:26] Modelo e pré-processador carregados com sucesso.
+2026-01-23 17:03:31 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     85.0              66.0               29.0      80.0  26.6                   0.0   31.0
+2026-01-23 17:03:31 DEBUG    [app:140] Dados após pré-processamento: [[-5.625       0.         -0.6744186  -1.22191175 -0.5114591   1.
+  31.          0.        ]]
+2026-01-23 17:03:31 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       2.0     90.0              70.0               25.0      80.0  24.0                   0.0   28.0
+2026-01-23 17:03:31 DEBUG    [app:140] Dados após pré-processamento: [[-5.625      -0.57142857 -0.97674419 -1.05482068 -0.18292616  2.
+  28.          0.        ]]
+2026-01-23 17:03:31 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       4.0    115.0              72.0               35.0     150.0  29.5                   0.0   35.0
+2026-01-23 17:03:31 DEBUG    [app:140] Dados após pré-processamento: [[ 3.12500000e+00  8.57142857e-01 -3.37209302e-01 -2.19365364e-01
+  -1.86596920e-02  4.00000000e+00  3.50000000e+01  0.00000000e+00]]
+2026-01-23 17:03:31 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       3.0    125.0              80.0               30.0       0.0  32.0                   1.0   42.0
+2026-01-23 17:03:31 DEBUG    [app:140] Dados após pré-processamento: [[-15.625        0.14285714  -0.04651163   0.11481676   0.63840618
+    3.          42.           1.        ]]
+2026-01-23 17:03:31 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       6.0    148.0              72.0               35.0       0.0  33.6                   1.0   50.0
+2026-01-23 17:03:31 DEBUG    [app:140] Dados após pré-processamento: [[-1.56250000e+01  8.57142857e-01  1.39534884e-01  8.83435660e-01
+  -1.86596920e-02  6.00000000e+00  5.00000000e+01  1.00000000e+00]]
+2026-01-23 17:03:31 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0    183.0              64.0               30.0       0.0  23.3                   1.0   32.0
+2026-01-23 17:03:31 DEBUG    [app:140] Dados após pré-processamento: [[-15.625        0.14285714  -1.05813953   2.05307311  -0.67572557
+    1.          32.           1.        ]]
+2026-01-23 17:03:31 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       8.0    181.0              68.0               36.0     495.0  30.1                   1.0   53.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[46.25        1.         -0.26744186  1.98623668 -0.34719263  8.
+  53.          1.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     60.0              62.0               20.0       0.0  21.0                   0.0   22.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[-15.625       -1.28571429  -1.3255814   -2.05736707  -0.83999204
+    0.          22.           0.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0      10.0    200.0              90.0               40.0     600.0  40.0                   1.0   60.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[59.375       1.57142857  0.88372093  2.62118273  1.45973853 10.
+  60.          1.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       2.0    140.0              85.0               30.0     200.0  28.9                   1.0   45.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[ 9.375       0.14285714 -0.40697674  0.61608996  1.04907235  2.
+  45.          1.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       7.0    130.0              88.0               35.0       0.0  33.1                   1.0   44.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[-15.625        0.85714286   0.08139535   0.28190783   1.29547206
+    7.          44.           1.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     92.0              70.0               25.0      80.0  22.1                   0.0   25.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[-5.625      -0.57142857 -1.19767442 -0.98798426 -0.18292616  0.
+  25.          0.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     89.0              66.0               23.0      94.0  21.5                   0.0   28.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[-3.875      -0.85714286 -1.26744186 -1.0882389  -0.5114591   1.
+  28.          0.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       2.0     95.0              72.0               28.0       0.0  23.8                   0.0   32.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[-1.56250000e+01 -1.42857143e-01 -1.00000000e+00 -8.87729620e-01
+  -1.86596920e-02  2.00000000e+00  3.20000000e+01  0.00000000e+00]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     85.0              62.0               20.0       0.0  20.3                   0.0   22.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[-15.625       -1.28571429  -1.40697674  -1.22191175  -0.83999204
+    0.          22.           0.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       3.0    100.0              75.0               30.0     120.0  25.9                   0.0   38.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[-0.625       0.14285714 -0.75581395 -0.72063856  0.22774001  3.
+  38.          0.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     78.0              64.0               22.0      85.0  19.7                   0.0   26.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[-5.         -1.         -1.47674419 -1.45583924 -0.67572557  1.
+  26.          0.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     88.0              68.0               24.0       0.0  22.0                   0.0   30.0
+2026-01-23 17:03:32 DEBUG    [app:140] Dados após pré-processamento: [[-15.625       -0.71428571  -1.20930233  -1.12165711  -0.34719263
+    0.          30.           0.        ]]
+2026-01-23 17:03:32 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       2.0     93.0              71.0               26.0      90.0  24.1                   0.0   35.0
+2026-01-23 17:03:33 DEBUG    [app:140] Dados após pré-processamento: [[-4.375      -0.42857143 -0.96511628 -0.95456605 -0.10079293  2.
+  35.          0.        ]]
+2026-01-23 17:03:33 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       4.0     97.0              74.0               29.0     110.0  26.3                   0.0   40.0
+2026-01-23 17:03:33 DEBUG    [app:140] Dados após pré-processamento: [[-1.875       0.         -0.70930233 -0.82089319  0.14560678  4.
+  40.          0.        ]]
+2026-01-23 17:03:33 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     83.0              65.0               21.0       0.0  21.8                   0.0   27.0
+2026-01-23 17:03:33 DEBUG    [app:140] Dados após pré-processamento: [[-15.625       -1.14285714  -1.23255814  -1.28874817  -0.59359233
+    1.          27.           0.        ]]
+2026-01-23 17:03:33 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       5.0    126.0              82.0               32.0       0.0  31.5                   1.0   48.0
+2026-01-23 17:03:33 DEBUG    [app:140] Dados após pré-processamento: [[-15.625        0.42857143  -0.10465116   0.14823498   0.80267265
+    5.          48.           1.        ]]
+2026-01-23 17:03:33 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       2.0    110.0              78.0               28.0       0.0  27.8                   0.0   39.0
+2026-01-23 17:03:33 DEBUG    [app:140] Dados após pré-processamento: [[-15.625       -0.14285714  -0.53488372  -0.38645643   0.47413971
+    2.          39.           0.        ]]
+2026-01-23 17:26:41 INFO     [app:81] Configuração de logging aplicada.
+2026-01-23 17:26:41 INFO     [app:20] Sistema de Logging Configurado.
+2026-01-23 17:26:55 INFO     [app:26] Modelo e pré-processador carregados com sucesso.
+2026-01-23 17:27:12 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     85.0              66.0               29.0      80.0  26.6                   0.0   31.0
+2026-01-23 17:27:13 DEBUG    [app:140] Dados após pré-processamento: [[-5.625       0.         -0.6744186  -1.22191175 -0.5114591   1.
+  31.          0.        ]]
+2026-01-23 17:27:13 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       2.0     90.0              70.0               25.0      80.0  24.0                   0.0   28.0
+2026-01-23 17:27:13 DEBUG    [app:140] Dados após pré-processamento: [[-5.625      -0.57142857 -0.97674419 -1.05482068 -0.18292616  2.
+  28.          0.        ]]
+2026-01-23 17:27:13 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       4.0    115.0              72.0               35.0     150.0  29.5                   0.0   35.0
+2026-01-23 17:27:13 DEBUG    [app:140] Dados após pré-processamento: [[ 3.12500000e+00  8.57142857e-01 -3.37209302e-01 -2.19365364e-01
+  -1.86596920e-02  4.00000000e+00  3.50000000e+01  0.00000000e+00]]
+2026-01-23 17:27:13 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       3.0    125.0              80.0               30.0       0.0  32.0                   1.0   42.0
+2026-01-23 17:27:13 DEBUG    [app:140] Dados após pré-processamento: [[-15.625        0.14285714  -0.04651163   0.11481676   0.63840618
+    3.          42.           1.        ]]
+2026-01-23 17:27:13 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       6.0    148.0              72.0               35.0       0.0  33.6                   1.0   50.0
+2026-01-23 17:27:13 DEBUG    [app:140] Dados após pré-processamento: [[-1.56250000e+01  8.57142857e-01  1.39534884e-01  8.83435660e-01
+  -1.86596920e-02  6.00000000e+00  5.00000000e+01  1.00000000e+00]]
+2026-01-23 17:27:13 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0    183.0              64.0               30.0       0.0  23.3                   1.0   32.0
+2026-01-23 17:27:13 DEBUG    [app:140] Dados após pré-processamento: [[-15.625        0.14285714  -1.05813953   2.05307311  -0.67572557
+    1.          32.           1.        ]]
+2026-01-23 17:27:13 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       8.0    181.0              68.0               36.0     495.0  30.1                   1.0   53.0
+2026-01-23 17:27:13 DEBUG    [app:140] Dados após pré-processamento: [[46.25        1.         -0.26744186  1.98623668 -0.34719263  8.
+  53.          1.        ]]
+2026-01-23 17:27:13 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     60.0              62.0               20.0       0.0  21.0                   0.0   22.0
+2026-01-23 17:27:13 DEBUG    [app:140] Dados após pré-processamento: [[-15.625       -1.28571429  -1.3255814   -2.05736707  -0.83999204
+    0.          22.           0.        ]]
+2026-01-23 17:27:13 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0      10.0    200.0              90.0               40.0     600.0  40.0                   1.0   60.0
+2026-01-23 17:27:13 DEBUG    [app:140] Dados após pré-processamento: [[59.375       1.57142857  0.88372093  2.62118273  1.45973853 10.
+  60.          1.        ]]
+2026-01-23 17:27:13 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       2.0    140.0              85.0               30.0     200.0  28.9                   1.0   45.0
+2026-01-23 17:27:14 DEBUG    [app:140] Dados após pré-processamento: [[ 9.375       0.14285714 -0.40697674  0.61608996  1.04907235  2.
+  45.          1.        ]]
+2026-01-23 17:27:14 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       7.0    130.0              88.0               35.0       0.0  33.1                   1.0   44.0
+2026-01-23 17:27:14 DEBUG    [app:140] Dados após pré-processamento: [[-15.625        0.85714286   0.08139535   0.28190783   1.29547206
+    7.          44.           1.        ]]
+2026-01-23 17:27:14 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     92.0              70.0               25.0      80.0  22.1                   0.0   25.0
+2026-01-23 17:27:14 DEBUG    [app:140] Dados após pré-processamento: [[-5.625      -0.57142857 -1.19767442 -0.98798426 -0.18292616  0.
+  25.          0.        ]]
+2026-01-23 17:27:14 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     89.0              66.0               23.0      94.0  21.5                   0.0   28.0
+2026-01-23 17:27:14 DEBUG    [app:140] Dados após pré-processamento: [[-3.875      -0.85714286 -1.26744186 -1.0882389  -0.5114591   1.
+  28.          0.        ]]
+2026-01-23 17:27:14 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       2.0     95.0              72.0               28.0       0.0  23.8                   0.0   32.0
+2026-01-23 17:27:14 DEBUG    [app:140] Dados após pré-processamento: [[-1.56250000e+01 -1.42857143e-01 -1.00000000e+00 -8.87729620e-01
+  -1.86596920e-02  2.00000000e+00  3.20000000e+01  0.00000000e+00]]
+2026-01-23 17:27:14 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     85.0              62.0               20.0       0.0  20.3                   0.0   22.0
+2026-01-23 17:27:14 DEBUG    [app:140] Dados após pré-processamento: [[-15.625       -1.28571429  -1.40697674  -1.22191175  -0.83999204
+    0.          22.           0.        ]]
+2026-01-23 17:27:14 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       3.0    100.0              75.0               30.0     120.0  25.9                   0.0   38.0
+2026-01-23 17:27:14 DEBUG    [app:140] Dados após pré-processamento: [[-0.625       0.14285714 -0.75581395 -0.72063856  0.22774001  3.
+  38.          0.        ]]
+2026-01-23 17:27:14 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     78.0              64.0               22.0      85.0  19.7                   0.0   26.0
+2026-01-23 17:27:14 DEBUG    [app:140] Dados após pré-processamento: [[-5.         -1.         -1.47674419 -1.45583924 -0.67572557  1.
+  26.          0.        ]]
+2026-01-23 17:27:14 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     88.0              68.0               24.0       0.0  22.0                   0.0   30.0
+2026-01-23 17:27:14 DEBUG    [app:140] Dados após pré-processamento: [[-15.625       -0.71428571  -1.20930233  -1.12165711  -0.34719263
+    0.          30.           0.        ]]
+2026-01-23 17:27:14 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       2.0     93.0              71.0               26.0      90.0  24.1                   0.0   35.0
+2026-01-23 17:27:15 DEBUG    [app:140] Dados após pré-processamento: [[-4.375      -0.42857143 -0.96511628 -0.95456605 -0.10079293  2.
+  35.          0.        ]]
+2026-01-23 17:27:15 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       4.0     97.0              74.0               29.0     110.0  26.3                   0.0   40.0
+2026-01-23 17:27:15 DEBUG    [app:140] Dados após pré-processamento: [[-1.875       0.         -0.70930233 -0.82089319  0.14560678  4.
+  40.          0.        ]]
+2026-01-23 17:27:15 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     83.0              65.0               21.0       0.0  21.8                   0.0   27.0
+2026-01-23 17:27:15 DEBUG    [app:140] Dados após pré-processamento: [[-15.625       -1.14285714  -1.23255814  -1.28874817  -0.59359233
+    1.          27.           0.        ]]
+2026-01-23 17:27:15 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       5.0    126.0              82.0               32.0       0.0  31.5                   1.0   48.0
+2026-01-23 17:27:15 DEBUG    [app:140] Dados após pré-processamento: [[-15.625        0.42857143  -0.10465116   0.14823498   0.80267265
+    5.          48.           1.        ]]
+2026-01-23 17:27:15 DEBUG    [app:131] Dados antes ddo pré-processamento:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       2.0    110.0              78.0               28.0       0.0  27.8                   0.0   39.0
+2026-01-23 17:27:15 DEBUG    [app:140] Dados após pré-processamento: [[-15.625       -0.14285714  -0.53488372  -0.38645643   0.47413971
+    2.          39.           0.        ]]
+2026-09-21 17:09:34 INFO     [app:81] Configuração de logging aplicada.
+2026-09-21 17:09:34 INFO     [app:20] Sistema de Logging Configurado.
+2026-09-21 17:09:37 INFO     [app:26] Modelo e pré-processador carregados com sucesso.
+2026-09-21 17:12:36 INFO     [app:64] Iniciando processamento de formulário
+2026-09-21 17:12:36 DEBUG    [app:85] Dados recebidos: {'Gravidez': 1.0, 'Glicose': 85.0, 'Pressão arterial': 66.0, 'Espessura da pele': 29.0, 'Insulina': 80.0, 'IMC': 26.6, 'Diabetes Descendente': 0.0, 'Idade': 31.0}
+2026-09-21 17:12:36 DEBUG    [app:89] Dados processados:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     85.0              66.0               29.0      80.0  26.6                   0.0   31.0
+2026-09-21 17:12:36 ERROR    [app:106] Erro: 'str' object has no attribute 'transform'
+Traceback (most recent call last):
+  File "C:\Users\pcwin\Documents\Especialista_em_AI_New\EAI_10_MLOps_LLMOps_AgentOps\Projetos\Diabetes_MLOps\app.py", line 91, in index
+    X = preprocessor.transform(df)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\compose\_column_transformer.py", line 1076, in transform
+    Xs = self._call_func_on_transformers(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\compose\_column_transformer.py", line 885, in _call_func_on_transformers
+    return Parallel(n_jobs=self.n_jobs)(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\joblib\parallel.py", line 1863, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\joblib\parallel.py", line 1792, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\pipeline.py", line 1290, in _transform_one
+    res = transformer.transform(X, **params.transform)
+          ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'transform'
+2026-09-21 17:14:01 INFO     [app:64] Iniciando processamento de formulário
+2026-09-21 17:14:01 DEBUG    [app:85] Dados recebidos: {'Gravidez': 0.0, 'Glicose': 60.0, 'Pressão arterial': 62.0, 'Espessura da pele': 20.0, 'Insulina': 0.0, 'IMC': 21.0, 'Diabetes Descendente': 0.0, 'Idade': 22.0}
+2026-09-21 17:14:01 DEBUG    [app:89] Dados processados:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     60.0              62.0               20.0       0.0  21.0                   0.0   22.0
+2026-09-21 17:14:01 ERROR    [app:106] Erro: 'str' object has no attribute 'transform'
+Traceback (most recent call last):
+  File "C:\Users\pcwin\Documents\Especialista_em_AI_New\EAI_10_MLOps_LLMOps_AgentOps\Projetos\Diabetes_MLOps\app.py", line 91, in index
+    X = preprocessor.transform(df)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\compose\_column_transformer.py", line 1076, in transform
+    Xs = self._call_func_on_transformers(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\compose\_column_transformer.py", line 885, in _call_func_on_transformers
+    return Parallel(n_jobs=self.n_jobs)(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\joblib\parallel.py", line 1863, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\joblib\parallel.py", line 1792, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\pipeline.py", line 1290, in _transform_one
+    res = transformer.transform(X, **params.transform)
+          ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'transform'
+2026-09-21 17:15:06 INFO     [app:64] Iniciando processamento de formulário
+2026-09-21 17:15:06 DEBUG    [app:85] Dados recebidos: {'Gravidez': 0.0, 'Glicose': 60.0, 'Pressão arterial': 62.0, 'Espessura da pele': 20.0, 'Insulina': 0.0, 'IMC': 21.0, 'Diabetes Descendente': 0.0, 'Idade': 22.0}
+2026-09-21 17:15:06 DEBUG    [app:89] Dados processados:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     60.0              62.0               20.0       0.0  21.0                   0.0   22.0
+2026-09-21 17:15:06 ERROR    [app:106] Erro: 'str' object has no attribute 'transform'
+Traceback (most recent call last):
+  File "C:\Users\pcwin\Documents\Especialista_em_AI_New\EAI_10_MLOps_LLMOps_AgentOps\Projetos\Diabetes_MLOps\app.py", line 91, in index
+    X = preprocessor.transform(df)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\compose\_column_transformer.py", line 1076, in transform
+    Xs = self._call_func_on_transformers(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\compose\_column_transformer.py", line 885, in _call_func_on_transformers
+    return Parallel(n_jobs=self.n_jobs)(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\joblib\parallel.py", line 1863, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\joblib\parallel.py", line 1792, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\pipeline.py", line 1290, in _transform_one
+    res = transformer.transform(X, **params.transform)
+          ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'transform'
+2026-09-21 17:19:09 INFO     [app:81] Configuração de logging aplicada.
+2026-09-21 17:19:09 INFO     [app:20] Sistema de Logging Configurado.
+2026-09-21 17:19:11 INFO     [app:26] Modelo e pré-processador carregados com sucesso.
+2026-09-21 17:21:03 INFO     [app:64] Iniciando processamento de formulário
+2026-09-21 17:21:03 DEBUG    [app:85] Dados recebidos: {'Gravidez': 1.0, 'Glicose': 85.0, 'Pressão arterial': 66.0, 'Espessura da pele': 29.0, 'Insulina': 80.0, 'IMC': 26.6, 'Diabetes Descendente': 0.0, 'Idade': 31.0}
+2026-09-21 17:21:03 DEBUG    [app:89] Dados processados:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     85.0              66.0               29.0      80.0  26.6                   0.0   31.0
+2026-09-21 17:21:03 ERROR    [app:106] Erro: 'str' object has no attribute 'transform'
+Traceback (most recent call last):
+  File "C:\Users\pcwin\Documents\Especialista_em_AI_New\EAI_10_MLOps_LLMOps_AgentOps\Projetos\Diabetes_MLOps\app.py", line 91, in index
+    X = preprocessor.transform(df)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\compose\_column_transformer.py", line 1076, in transform
+    Xs = self._call_func_on_transformers(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\compose\_column_transformer.py", line 885, in _call_func_on_transformers
+    return Parallel(n_jobs=self.n_jobs)(jobs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\parallel.py", line 74, in __call__
+    return super().__call__(iterable_with_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\joblib\parallel.py", line 1863, in __call__
+    return output if self.return_generator else list(output)
+                                                ^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\joblib\parallel.py", line 1792, in _get_sequential_output
+    res = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\utils\parallel.py", line 136, in __call__
+    return self.function(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\sklearn\pipeline.py", line 1290, in _transform_one
+    res = transformer.transform(X, **params.transform)
+          ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'transform'
+2026-09-21 17:53:23 INFO     [app:81] Configuração de logging aplicada.
+2026-09-21 17:53:23 INFO     [app:18] Iniciando script salva_modelo.py
+2026-09-21 17:53:23 INFO     [app:19] Carregando dados originais de 'data/diabetesX.csv'
+2026-09-21 17:53:23 CRITICAL [app:89] Erro: Arquivo de dados não encontrado. Verifique o caminho/nome. Detalhes: [Errno 2] No such file or directory: 'data/diabetesX.csv'
+Traceback (most recent call last):
+  File "C:\Users\pcwin\Documents\Especialista_em_AI_New\EAI_10_MLOps_LLMOps_AgentOps\Projetos\Diabetes_MLOps\salva_modelo.py", line 20, in <module>
+    df = pd.read_csv('data/diabetesX.csv') # Use 'data' em vez de 'date'?
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/diabetesX.csv'
+2026-09-21 17:54:42 INFO     [app:81] Configuração de logging aplicada.
+2026-09-21 17:54:42 INFO     [app:18] Iniciando script salva_modelo.py
+2026-09-21 17:54:42 INFO     [app:19] Carregando dados originais de 'data/raw/v1/diabetes.csv'
+2026-09-21 17:54:42 CRITICAL [app:89] Erro: Arquivo de dados não encontrado. Verifique o caminho/nome. Detalhes: [Errno 2] No such file or directory: 'data/diabetesX.csv'
+Traceback (most recent call last):
+  File "C:\Users\pcwin\Documents\Especialista_em_AI_New\EAI_10_MLOps_LLMOps_AgentOps\Projetos\Diabetes_MLOps\salva_modelo.py", line 20, in <module>
+    df = pd.read_csv('data/diabetesX.csv') # Use 'data' em vez de 'date'?
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "C:\Users\pcwin\anaconda3\envs\esp_ai\Lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/diabetesX.csv'
+2026-09-21 17:55:27 INFO     [app:81] Configuração de logging aplicada.
+2026-09-21 17:55:27 INFO     [app:18] Iniciando script salva_modelo.py
+2026-09-21 17:55:27 INFO     [app:19] Carregando dados originais de 'data/raw/v1/diabetes.csv'
+2026-09-21 17:55:27 DEBUG    [app:21] Colunas carregadas: ['Pregnancies', 'Glucose', 'BloodPressure', 'SkinThickness', 'Insulin', 'BMI', 'DiabetesPedigreeFunction', 'Age', 'Outcome']
+2026-09-21 17:55:27 CRITICAL [app:27] Coluna target 'Resultado' não encontrada. Colunas disponíveis: ['Pregnancies', 'Glucose', 'BloodPressure', 'SkinThickness', 'Insulin', 'BMI', 'DiabetesPedigreeFunction', 'Age', 'Outcome']
+2026-09-21 17:55:27 CRITICAL [app:91] Erro de valor (ex: coluna faltando): Coluna target 'Resultado' não encontrada.
+Traceback (most recent call last):
+  File "C:\Users\pcwin\Documents\Especialista_em_AI_New\EAI_10_MLOps_LLMOps_AgentOps\Projetos\Diabetes_MLOps\salva_modelo.py", line 28, in <module>
+    raise ValueError(f"Coluna target '{target_column}' não encontrada.")
+ValueError: Coluna target 'Resultado' não encontrada.
+2026-09-21 17:58:17 INFO     [app:81] Configuração de logging aplicada.
+2026-09-22 09:00:35 INFO     [app:81] Configuração de logging aplicada.
+2026-09-22 09:15:32 INFO     [app:81] Configuração de logging aplicada.
+2026-09-22 09:17:09 INFO     [app:81] Configuração de logging aplicada.
+2026-09-22 09:17:09 INFO     [app:21] Iniciando script salva_modelo.py
+2026-09-22 09:17:09 INFO     [app:22] Carregando dados originais de 'data/raw/v1/diabetes.csv'
+2026-09-22 09:17:09 DEBUG    [app:24] Colunas carregadas (bruto): ['Pregnancies', 'Glucose', 'BloodPressure', 'SkinThickness', 'Insulin', 'BMI', 'DiabetesPedigreeFunction', 'Age', 'Outcome']
+2026-09-22 09:17:09 DEBUG    [app:31] Colunas após rename/imputação: ['Gravidez', 'Glicose', 'Pressão arterial', 'Espessura da pele', 'Insulina', 'IMC', 'Diabetes Descendente', 'Idade', 'Resultado']
+2026-09-22 09:17:09 INFO     [app:42] Dados carregados: 768 linhas.
+2026-09-22 09:17:09 INFO     [app:45] Definindo o pré-processador ColumnTransformer
+2026-09-22 09:17:09 INFO     [app:69] Ajustando (fit) o pré-processador e transformando os dados de treino...
+2026-09-22 09:17:09 INFO     [app:71] Dados de treino pré-processados.
+2026-09-22 09:17:09 INFO     [app:73] Treinando o modelo RandomForestClassifier...
+2026-09-22 09:17:10 INFO     [app:80] Modelo treinado com sucesso.
+2026-09-22 09:17:10 INFO     [app:91] Salvando pré-processador em 'artifacts/model_v1\preprocessor.pkl'
+2026-09-22 09:17:10 INFO     [app:93] Salvando modelo em 'artifacts/model_v1\model.pkl'
+2026-09-22 09:17:10 INFO     [app:96] ✅ Modelo e pré-processador salvos com sucesso!
+2026-09-22 09:18:58 INFO     [app:81] Configuração de logging aplicada.
+2026-09-22 09:18:58 INFO     [app:20] Sistema de Logging Configurado.
+2026-09-22 09:18:59 INFO     [app:26] Modelo e pré-processador carregados com sucesso.
+2026-09-22 09:20:07 INFO     [app:64] Iniciando processamento de formulário
+2026-09-22 09:20:07 DEBUG    [app:85] Dados recebidos: {'Gravidez': 1.0, 'Glicose': 85.0, 'Pressão arterial': 66.0, 'Espessura da pele': 29.0, 'Insulina': 80.0, 'IMC': 26.6, 'Diabetes Descendente': 0.0, 'Idade': 31.0}
+2026-09-22 09:20:07 DEBUG    [app:89] Dados processados:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     85.0              66.0               29.0      80.0  26.6                   0.0   31.0
+2026-09-22 09:20:07 DEBUG    [app:93] Dados após pré-processamento: [[-7.82608696  0.         -0.62637363 -1.20506583 -0.5283186   1.
+   0.         31.        ]]
+2026-09-22 09:20:07 INFO     [app:98] Predição realizada - Resultado: 0, Probabilidade: 5.29%
+2026-09-22 09:21:43 INFO     [app:64] Iniciando processamento de formulário
+2026-09-22 09:21:43 DEBUG    [app:85] Dados recebidos: {'Gravidez': 0.0, 'Glicose': 60.0, 'Pressão arterial': 62.0, 'Espessura da pele': 20.0, 'Insulina': 0.0, 'IMC': 21.0, 'Diabetes Descendente': 0.0, 'Idade': 22.0}
+2026-09-22 09:21:43 DEBUG    [app:89] Dados processados:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       0.0     60.0              62.0               20.0       0.0  21.0                   0.0   22.0
+2026-09-22 09:21:43 DEBUG    [app:93] Dados após pré-processamento: [[-21.73913043  -1.28571429  -1.24175824  -2.0269351   -0.85920438
+    0.           0.          22.        ]]
+2026-09-22 09:21:43 INFO     [app:98] Predição realizada - Resultado: 0, Probabilidade: 5.50%
+2026-09-22 09:22:35 INFO     [app:64] Iniciando processamento de formulário
+2026-09-22 09:22:35 DEBUG    [app:85] Dados recebidos: {'Gravidez': 3.0, 'Glicose': 125.0, 'Pressão arterial': 80.0, 'Espessura da pele': 30.0, 'Insulina': 0.0, 'IMC': 32.0, 'Diabetes Descendente': 1.0, 'Idade': 42.0}
+2026-09-22 09:22:35 DEBUG    [app:89] Dados processados:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       3.0    125.0              80.0               30.0       0.0  32.0                   1.0   42.0
+2026-09-22 09:22:35 DEBUG    [app:93] Dados após pré-processamento: [[-2.17391304e+01  1.42857143e-01 -3.29670330e-02  1.09925016e-01
+   6.29781623e-01  3.00000000e+00  1.00000000e+00  4.20000000e+01]]
+2026-09-22 09:22:35 INFO     [app:98] Predição realizada - Resultado: 0, Probabilidade: 42.29%
+2026-12-18 17:30:53 INFO     [app:83] Configuração de logging aplicada.
+2026-12-18 17:30:53 INFO     [app:22] Sistema de Logging Configurado.
+2026-12-18 17:30:56 INFO     [app:28] Modelo e pré-processador carregados com sucesso.
+2026-12-18 17:35:29 INFO     [app:66] Iniciando processamento de formulário
+2026-12-18 17:35:29 DEBUG    [app:87] Dados recebidos: {'Gravidez': 1.0, 'Glicose': 85.0, 'Pressão arterial': 66.0, 'Espessura da pele': 29.0, 'Insulina': 80.0, 'IMC': 26.6, 'Diabetes Descendente': 0.0, 'Idade': 31.0}
+2026-12-18 17:35:29 DEBUG    [app:91] Dados processados:    Gravidez  Glicose  Pressão arterial  Espessura da pele  Insulina   IMC  Diabetes Descendente  Idade
+0       1.0     85.0              66.0               29.0      80.0  26.6                   0.0   31.0
+2026-12-18 17:35:29 DEBUG    [app:95] Dados após pré-processamento: [[-5.625       0.         -0.6744186  -1.22191175 -0.5114591   1.
+  31.          0.        ]]
+2026-12-18 17:35:29 INFO     [app:100] Predição realizada - Resultado: 0, Probabilidade: 4.25%
