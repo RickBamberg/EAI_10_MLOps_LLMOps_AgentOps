@@ -1,0 +1,61 @@
+model:
+  name: fraud_detection
+  version: v2
+  status: superada pela v3 (ver closure.md)
+  algorithm: RandomForestClassifier
+  hyperparameters:
+    max_depth: 15
+    min_samples_leaf: 5
+  objective: Classificação binária (fraude / não fraude)
+  train_date: não registrada (ver os runs no MLflow)
+
+data:
+  dataset: BankSim
+  rows: 594643
+  fraud_rows: 7200
+  split: estratificado, test_size 0.2 (118929 transações de teste, 1440 fraudes)
+  note: data/raw/v2 é idêntico (mesmo hash) a data/raw/v1
+
+features:
+  count: 12
+  source: monitoring/features_config.py (FEATURES_ESTAVEIS)
+  names: [amount, age, gender_encoded, category_encoded, qtd_transacoes, alert_freq,
+          alert_valor, valor_relativo_cliente, amount_media_5steps, primeira_tx_merchant,
+          mesma_localizacao, num_zipcodes_cliente]
+  excluded: [step]
+  training: src/features/v2/build_features.py, com o histórico do cliente
+  api: src/features/v2/build_features_api.py, features aproximadas (sem estado)
+
+training:
+  command: python -m src.models.v2.train
+  threshold: 0.5
+  scaler: nenhum
+
+metrics:            # limiar 0,5, features do treino
+  roc_auc: 0.9961
+  pr_auc: 0.8774
+  precision_fraud: 0.926
+  recall_fraud: 0.690
+  f1_fraud: 0.791
+
+train_serving_skew:   # mesmo modelo servido com as features da API stateless
+  source: doc/v2/desalinhamento_treino_vs_api.json (utils/experimento_desalinhamento_v2.py)
+  pr_auc: 0.760
+  precision_fraud: 0.780
+  recall_fraud: 0.667
+  false_positives: cerca de 3,4 vezes mais
+
+artifacts:
+  path: artifacts/model_v2/
+  files: [model_v2.pkl, encoders_v2.pkl, reference_features_v2.csv, confusion_matrix.png]
+  baseline: monitoring/baseline/baseline_v2.json
+
+serving:
+  command: uvicorn src.api.v2.main:app --port 8001
+  api: stateless; o contrato de entrada está em src/api/v2/schemas.py (ver /docs)
+  monitoring: python -m monitoring.monitor --model v2
+  reports: monitoring/reports/v2/
+
+mlflow:
+  experiments: [Fraud_Detection_v2, Fraud_Detection_v2_Monitoring]
+  note: o mlruns antigo tem artifact_location da máquina anterior; não reutilizar esses nomes
