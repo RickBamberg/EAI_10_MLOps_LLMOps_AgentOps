@@ -1,0 +1,72 @@
+================================================================================
+ESTRUTURA DO PROJETO — Assistente_Tecnico_IA
+================================================================================
+Caminho: c:\Users\pcwin\Documents\Especialista_em_AI_New\EAI_10_MLOps_LLMOps_AgentOps\Projetos\Assistente_Tecnico_IA
+Data:    09/10/2026
+Formato: árvore estilo Explorer (├── / └──); pastas marcadas com \ e
+         diretórios vazios indicados com (vazio).
+================================================================================
+
+Assistente_Tecnico_IA\
+├── .dockerignore                                         
+├── AGENT_CONTEXT.md                                      
+├── api.py                                                
+├── app.py                                                
+├── bild_docker.txt                                       
+├── data\
+│   ├── cache\
+│   │   ├── indice_codigo.pkl                             
+│   │   └── indice_rag.pkl                                
+│   ├── chroma_db\
+│   │   ├── 9f5ab618-9dba-4f72-a28a-07c065674629\
+│   │   │   ├── data_level0.bin                           
+│   │   │   ├── header.bin                                
+│   │   │   ├── index_metadata.pickle                     
+│   │   │   ├── length.bin                                
+│   │   │   └── link_lists.bin                            
+│   │   └── chroma.sqlite3                                
+│   ├── historico\
+│   │   ├── v1_historico_global.json                      
+│   │   ├── v2_historico_global.json                      
+│   │   └── v3_historico_global.json                      
+│   └── historico_global.json                             
+├── docker-compose.yml                                    
+├── Dockerfile                                            
+├── docs\
+│   ├── arquitetura.md                                    
+│   ├── evolucao.md                                       
+│   └── mlops.md                                          
+├── README.md                                             
+├── requirements.txt                                      
+├── static\                                              (vazio)
+├── templates\
+│   └── index.html                                        
+├── v1\
+│   ├── assistente.py                                     
+│   └── data\                                            (vazio)
+├── v2\
+│   ├── assistente.py                                     
+│   └── data\
+│       └── historico_global.json                         
+└── v3\
+    ├── assistente.py                                     
+    └── data\
+        └── historico_global.json                         
+
+================================================================================
+RESUMO
+================================================================================
+Total de subpastas: 21
+Total de arquivos:  45
+  - Arquivos Python (.py):        7   (api, app, shared\llm_factory,
+                                       shared\tool_runner, v1, v2, v3)
+  - Cache Python (.pyc):         11
+  - Documentos Markdown (.md):    5   (README, AGENT_CONTEXT + docs\)
+  - Dados (.json/.pkl/.bin/...): 14
+  - Configuração / infra:         6   (.dockerignore, .vscode\settings.json,
+                                       Dockerfile, docker-compose.yml,
+                                       requirements.txt x2)
+  - Outros (.txt/.html):          2   (bild_docker.txt, templates\index.html)
+
+Pastas vazias: static\, v1\data\
+================================================================================
