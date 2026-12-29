@@ -1,0 +1,68 @@
+model:
+  name: fraud_detection
+  version: v3
+  status: ativa
+  algorithm: RandomForestClassifier
+  hyperparameters:
+    max_depth: 10
+  objective: Classificação binária (fraude / não fraude)
+  train_date: não registrada (ver o run no MLflow Fraud_Detection_v3_local)
+
+data:
+  dataset: BankSim
+  rows: 594643
+  fraud_rows: 7200
+  split: ver src/training/train_v3.py
+  note: data/raw/v2 é idêntico (mesmo hash) a data/raw/v1
+
+features:
+  count: 12
+  source: monitoring/features_config.py (FEATURES_ESTAVEIS)
+  names: [amount, age, gender_encoded, category_encoded, qtd_transacoes, alert_freq,
+          alert_valor, valor_relativo_cliente, amount_media_5steps, primeira_tx_merchant,
+          mesma_localizacao, num_zipcodes_cliente]
+  excluded: [step]
+  computation: monitoring/online_features.py (compute_online_features) com o estado do cliente (monitoring/state_manager.py), a mesma função no treino e na API
+
+training:
+  command: python -m src.training.train_v3
+  threshold: 0.5
+  scaler: nenhum
+
+metrics:            # limiar 0,5
+  roc_auc: 0.9965
+  pr_auc: 0.8815
+  precision_fraud: 0.910
+  recall_fraud: 0.692
+  f1_fraud: 0.786
+
+validation:
+  replay: python -m utils.test_replay_v3
+  result: features e probabilidades idênticas entre a API e o treino (20 transações, 12 features), também com a API em container
+  traffic: tráfego normal sem alertas nas features por transação (PSI até ~0,01); cenário de drift detectado (amount 0,327, amount_media_5steps 0,721, category_encoded 0,486, prob. média +171%)
+
+artifacts:
+  path: artifacts/model_v3/
+  files: [model_v3.pkl, encoders_v3.pkl, reference_features_v3.csv]
+  baseline: monitoring/baseline/baseline_v3.json
+
+serving:
+  command: uvicorn src.api.v3.main:app
+  port: 8000
+  api: stateful (estado do cliente em memória); contrato em src/api/v3/schemas.py (ver /docs)
+  docker: docker build -t fraude-mlops . (python:3.10-slim; v2 via -e APP_MODULE=src.api.v2.main:app)
+  llm: probabilidade >= 0.6 enfileira a transação para o insight do LLM (src/llm/)
+  monitoring: python -m monitoring.monitor --model v3
+  reports: monitoring/reports/
+  latency_ms:
+    local: mediana 68 a 76, P95 91 a 101 (tráfego sequencial)
+    container_docker_desktop: mediana 128, P95 191 (volume de logs no Windows)
+
+mlflow:
+  experiment: Fraud_Detection_v3_local
+
+limitations:
+  - Cold start: na primeira transação do cliente, valor_relativo_cliente vira 1e6 a 1e9 e alert_valor vira 1; tratar exige retreino.
+  - O estado do cliente fica em memória (perde-se ao reiniciar a API; um processo só).
+  - age e gender_encoded são atributos do cliente: o PSI deles oscila com poucos clientes.
+  - Recall de 0,692 no limiar 0,5.
