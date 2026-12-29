@@ -1,0 +1,12 @@
+imbalanced-learn
+mlflow>=3.0
+uvicorn
+joblib
+fastapi
+pydantic>=2
+scipy>=1.16
+
+# Dev
+pytest
+black
+flake8

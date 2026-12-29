@@ -1,0 +1,337 @@
+src/eda/
+
+eda_basic.py
+
+# Data Visualization
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+def ver_boxplot(df, title): 
+    plt.figure(figsize=(18, 7))
+    sns.boxplot(data=df)
+    plt.title(title)
+    plt.xticks(rotation=45, ha='right')
+    plt.tight_layout()
+    plt.show()
+    
+def ver_countplot(df, title): 
+    plt.figure(figsize=(6, 4))
+    plt.title(title)
+    sns.countplot(x='Resultado', data=df, palette='pastel')
+    plt.xlabel("Diagnóstico de Diabetes")
+    plt.ylabel("Quantidade")
+    # Adiciona contagens no topo das barras
+    for p in plt.gca().patches:
+        plt.gca().annotate(f'{int(p.get_height())}', (p.get_x() + p.get_width() / 2., p.get_height()), ha='center', va='center', xytext=(0, 5), textcoords='offset points')
+    plt.tight_layout()
+    plt.show()
+
+src/features/
+
+built_features.py
+
+# ============================================================================
+# 1. FEATURES BASEADAS NO DATASET
+# ============================================================================
+import pandas as pd
+
+def build_rename(df):
+
+    df.rename(columns={
+        "Pregnancies": "Gravidez",
+        "Glucose": "Glicose",
+        "BloodPressure": "Pressão arterial",
+        "SkinThickness": "Espessura da pele",
+        "Insulin": "Insulina",
+        "BMI": "IMC",
+        "DiabetesPedigreeFunction": "Diabetes Descendente",
+        "Age": "Idade",
+        "Outcome": "Resultado"
+    }, inplace=True) 
+       
+    return df
+
+def build_isnull(df):
+
+    # [CÓDIGO - Bloco 14: Tratamento de Zeros pela mediana]
+    colunas_para_imputar = ['Glicose', 'Pressão arterial', 'Espessura da pele', 'Insulina', 'IMC']
+    for coluna in colunas_para_imputar:
+        # Calcula a mediana ignorando os zeros existentes
+        mediana_coluna = df.loc[df[coluna] > 0, coluna].median()
+
+        if pd.isna(mediana_coluna):
+            print(f"Aviso: Mediana não-zero não calculada para '{coluna}'. Verifique os dados.")
+            # Estratégia alternativa se necessário (ex: usar média geral, mas menos ideal)
+            # mediana_coluna = df[coluna].median() # Usaria a mediana incluindo zeros
+            continue
+
+        # print(f"Coluna: '{coluna}' - Mediana (sem zeros): {mediana_coluna:.2f} - Zeros encontrados: {df[coluna].eq(0).sum()}")
+
+        # Imputa os zeros com a mediana calculada
+        df.loc[df[coluna] == 0, coluna] = mediana_coluna
+
+    return df
+
+src/models/
+
+base_model.py
+
+# Split treino/teste com estratificação
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import classification_report, roc_auc_score
+
+def split_data(X, y, test_size=0.30, random_state=42):
+    return train_test_split(X, y, test_size=0.30, random_state=42, stratify=y)
+
+scaler_minmax.py
+
+# 1. Inicializar e ajustar o Scaler SOMENTE no treino
+from sklearn.preprocessing import MinMaxScaler
+
+def scaler_minmax_data(X_train, X_test):
+    
+    scaler_minmax = MinMaxScaler()
+    X_train_norm = scaler_minmax.fit_transform(X_train)
+    X_test_norm = scaler_minmax.transform(X_test) # Apenas transforma o teste
+
+    return X_train_norm, X_test_norm, scaler_minmax
+
+scaler_misto.py
+
+# Normalização das features
+from sklearn.preprocessing import StandardScaler, RobustScaler
+from sklearn.compose import ColumnTransformer
+
+def scaler_misto_data(X_train, X_test, colunas_robust, colunas_standard):
+    
+    transformer_misto = ColumnTransformer(
+        transformers=[
+            ('robust', RobustScaler(), colunas_robust),
+            ('standard', StandardScaler(), colunas_standard)
+        ],
+        remainder='passthrough' # Mantém as colunas não especificadas (se houver)
+        # Ou remainder='drop' se quiser descartá-las
+    )
+    # 2. Ajustar o Transformer SOMENTE no treino e transformar treino/teste
+    X_train_misto = transformer_misto.fit_transform(X_train)
+    X_test_misto = transformer_misto.transform(X_test)
+
+    return X_train_misto, X_test_misto, transformer_misto
+
+scaler.py
+
+# Normalização das features
+from sklearn.preprocessing import StandardScaler, RobustScaler
+from sklearn.compose import ColumnTransformer
+
+def scaler_data(X_train, X_test):
+    scaler = StandardScaler()
+    X_train_scaled = scaler.fit_transform(X_train)
+    X_test_scaled = scaler.transform(X_test)
+
+    return X_train_scaled, X_test_scaled, scaler
+
+def scaler_misto_data(X_train, X_test, colunas_robust, colunas_standard):
+    
+    transformer_misto = ColumnTransformer(
+        transformers=[
+            ('robust', RobustScaler(), colunas_robust),
+            ('standard', StandardScaler(), colunas_standard)
+        ],
+        remainder='passthrough' # Mantém as colunas não especificadas (se houver)
+        # Ou remainder='drop' se quiser descartá-las
+    )
+    # 2. Ajustar o Transformer SOMENTE no treino e transformar treino/teste
+    X_train_misto = transformer_misto.fit_transform(X_train)
+    X_test_misto = transformer_misto.transform(X_test)
+
+    return X_train_misto, X_test_misto, transformer_misto
+
+
+smote.py
+
+# Balanceamento
+from imblearn.over_sampling import SMOTE 
+
+
+def smote_data(X_train_std, y_train):
+    # 2. Aplicar SMOTE SOMENTE nos dados de treino já padronizados
+    smote = SMOTE(random_state=42)
+    X_train_std_bal, y_train_std_bal = smote.fit_resample(X_train_std, y_train)
+
+    return X_train_std_bal, y_train_std_bal, smote
+
+src/models/v1/
+
+evaluate.py
+
+# evaluate.py
+import time
+from sklearn.metrics import (
+    classification_report, confusion_matrix, roc_auc_score,
+    precision_recall_curve, roc_curve, f1_score, 
+    precision_score, recall_score
+)
+
+# Função para avaliar modelos
+def evaluate_model(model, X_train, X_test, y_train, y_test, model_name):
+    """Treina e avalia um modelo de classificação"""
+    print(f"\n{'='*60}")
+    print(f"Treinando: {model_name}")
+    print(f"{'='*60}")
+    
+    # Treinamento
+    start = time.time()
+    model.fit(X_train, y_train)
+    
+    # Predições
+    y_pred = model.predict(X_test)
+    y_pred_proba = model.predict_proba(X_test)[:, 1]
+    
+    # Métricas
+    precision = precision_score(y_test, y_pred)
+    recall = recall_score(y_test, y_pred)
+    f1 = f1_score(y_test, y_pred)
+    roc_auc = roc_auc_score(y_test, y_pred_proba)
+    end = time.time()
+    tempo = end - start
+    
+    print(f"\nMétricas no conjunto de teste:")
+    print(f"  Precision: {precision:.4f}")
+    print(f"  Recall:    {recall:.4f}")
+    print(f"  F1-Score:  {f1:.4f}")
+    print(f"  ROC-AUC:   {roc_auc:.4f}")
+    print(f"  Tempo (1000): {tempo:.4f}s")
+    
+    # Confusion Matrix
+    cm = confusion_matrix(y_test, y_pred)
+    tn = cm[0, 0]
+    fp = cm[0, 1]
+    fn = cm[1, 0]
+    tp = cm[1, 1]
+
+    print(f"\nMatriz de Confusão:")
+    print(cm)
+    
+    # Classification Report
+    print(f"\nRelatório de Classificação:")
+    print(classification_report(y_test, y_pred, target_names=['Normal', 'Fraude']))
+    print("✅ Função de avaliação criada!")   
+     
+    return {
+        'model': model,
+        'y_pred': y_pred,
+        'y_pred_proba': y_pred_proba,
+        'precision': precision,
+        'recall': recall,
+        'f1': f1,
+        'roc_auc': roc_auc,
+        'cm': cm,
+        'tn': tn,
+        'fp': fp,
+        'fn': fn,
+        'tp': tp,
+        'tempo': tempo       
+    }
+
+pipeline.py
+
+# Pipeline de Machine Learning
+import time
+from models.v1.evaluate import evaluate_model
+from models.v1.train_lr import train_lr
+from models.v1.train_rf import train_rf
+from models.v1.train_xgb import train_xgb
+from models.v1.train_svc import train_svc
+from models.v1.train_dt import train_dt
+
+def pipeline(X_train, X_test, y_train, y_test, model_type):
+
+    if model_type == "lr":
+        model_name = "Logistic Regression"
+        model = train_lr()
+    elif model_type == "rf":
+        model_name = "Random Forest"
+        model = train_rf()
+    elif model_type == "xgb":
+        model_name = "XGBClassifier"
+        model = train_xgb()
+    elif model_type == "svc":
+        model_name = "Support Vector Classifier"
+        model = train_svc()
+    elif model_type == "dt":
+        model_name = "Decision Tree"
+        model = train_dt()
+
+    result = evaluate_model(model, X_train, X_test, y_train, y_test, model_name)
+    
+    return result
+
+train.dt.py
+
+# Arvore de Decisão
+from sklearn.tree import DecisionTreeClassifier
+
+def train_dt():
+    model = DecisionTreeClassifier(
+        random_state=42
+    )
+    return model
+
+train_lr.py
+
+# Logistic Regression
+from sklearn.linear_model import LogisticRegression
+
+def train_lr():
+    model = LogisticRegression(
+        random_state=42,
+        max_iter=1000
+#       class_weight='balanced'
+
+    )  
+    return model
+
+
+train_rf.py
+
+# Random Forest
+from sklearn.ensemble import RandomForestClassifier
+
+def train_rf():
+    model = RandomForestClassifier(
+        n_estimators=200,
+        max_depth=10,
+        random_state=42
+#        min_samples_split=10,
+#        min_samples_leaf=5,
+#        class_weight='balanced',
+#        n_jobs=-1
+    )
+    return model
+
+train_svc.py
+
+# SVC
+from sklearn.svm import SVC
+
+def train_svc():
+    model = SVC(
+        random_state=42,
+        probability=True
+    )
+    return model
+
+train_sgb.py
+
+# Gradient xgboost
+from xgboost import XGBClassifier
+def train_xgb():
+    model = XGBClassifier(random_state=42, 
+                use_label_encoder=False, 
+                eval_metric='logloss'
+    )
+    
+    return model
+
+

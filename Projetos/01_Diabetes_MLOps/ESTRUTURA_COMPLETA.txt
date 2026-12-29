@@ -1,0 +1,195 @@
+================================================================================
+                    ESTRUTURA DO PROJETO: Diabetes MLOps
+================================================================================
+
+RAIZ DO PROJETO
+├── AGENT_CONTEXT.md
+├── app.py
+├── Dockerfile
+├── ESTRUTURA_PROJETO.txt
+├── ESTRUTURA_COMPLETA.txt (este arquivo)
+├── README_ant.md
+├── README.md
+├── requirements_docker_fastapi.txt
+├── requirements_docker_flask.txt
+├── requirements.txt
+├── teste.txt
+├── artifacts/
+│   └── model_v1/
+│       ├── closure.md
+│       └── metadata.json
+├── data/
+│   ├── inference/
+│   │   └── v1/
+│   ├── processed/
+│   └── raw/
+│       └── v1/
+│           ├── diabetes.csv
+│           └── test_cases.csv
+├── logs/
+├── mlruns/
+│   ├── 0/
+│   │   └── meta.yaml
+│   ├── 583916828870336156/
+│   │   ├── meta.yaml
+│   │   └── 3e137ea3e8624c0c9dc2c6e3de66e16a/
+│   │       ├── meta.yaml
+│   │       ├── artifacts/
+│   │       │   ├── data_sample/
+│   │       │   └── model/
+│   │       ├── metrics/
+│   │       │   ├── accuracy
+│   │       │   ├── precision
+│   │       │   ├── recall
+│   │       │   ├── roc_auc
+│   │       │   └── tempo
+│   │       ├── params/
+│   │       │   ├── max_depth
+│   │       │   ├── n_estimators
+│   │       │   ├── n_features
+│   │       │   ├── random_state
+│   │       │   └── threshold
+│   │       └── tags/
+│   │           ├── author
+│   │           ├── experiment_type
+│   │           ├── mlflow.log-model.history
+│   │           ├── mlflow.runName
+│   │           ├── mlflow.source.name
+│   │           ├── mlflow.source.type
+│   │           ├── mlflow.user
+│   │           ├── model_family
+│   │           ├── project
+│   │           └── version
+│   └── models/
+│       └── Diabetes_RF/
+│           ├── meta.yaml
+│           └── version-1/
+├── monitoring/
+│   └── drift_decision.md
+├── notebooks/
+│   ├── Diabetes_ant.ipynb
+│   └── Diabetes_MLOps.ipynb
+├── src/
+│   ├── api/
+│   │   ├── main.py
+│   │   └── schemas.py
+│   ├── config/
+│   │   └── columns
+│   ├── data/
+│   │   └── load_data.py
+│   ├── eda/
+│   │   └── eda_basic.py
+│   ├── features/
+│   │   └── v1/
+│   │       ├── build_features.py
+│   │       ├── rename_features.py
+│   │       └── zero_median_imputer.py
+│   ├── inference/
+│   │   └── v1/
+│   │       ├── load_artifacts.py
+│   │       ├── load_model_mlflow.py
+│   │       ├── predict.py
+│   │       └── preprocess_input.py
+│   ├── models/
+│   │   ├── base_model.py
+│   │   ├── scaler_minmax.py
+│   │   ├── scaler_misto.py
+│   │   ├── scaler.py
+│   │   ├── smote.py
+│   │   └── v1/
+│   │       ├── evaluate.py
+│   │       ├── pipeline.py
+│   │       ├── save_model.py
+│   │       ├── train_dt.py
+│   │       ├── train_lr.py
+│   │       ├── train_rf.py
+│   │       ├── train_svc.py
+│   │       ├── train_xgb.py
+│   │       └── train.py
+│   ├── schemas/
+│   │   └── request.py
+│   └── utils/
+├── static/
+│   └── style.css
+├── templates/
+│   ├── index.html
+│   ├── results.html
+│   └── test_results.html
+└── util/
+    ├── __init__.py
+    └── logging_config.py
+
+
+================================================================================
+                            DESCRIÇÃO DOS DIRETÓRIOS
+================================================================================
+
+artifacts/
+    Armazena artefatos de modelos treinados
+    └── model_v1/: Versão 1 do modelo com metadados
+
+data/
+    Gerencia dados do projeto
+    ├── raw/: Dados brutos originais
+    ├── processed/: Dados processados
+    └── inference/: Dados para inferência
+
+logs/
+    Armazena arquivos de log da aplicação
+
+mlruns/
+    Diretório do MLflow contendo:
+    ├── Experimentos e execuções
+    ├── Artefatos dos modelos
+    ├── Métricas de desempenho
+    ├── Parâmetros dos modelos
+    └── Tags e metadados
+
+monitoring/
+    Contém informações de monitoramento (drift, performance)
+
+notebooks/
+    Jupyter notebooks para análise exploratória e testes
+
+src/
+    Código-fonte principal do projeto
+    ├── api/: API (FastAPI/Flask)
+    ├── config/: Configurações
+    ├── data/: Carregamento de dados
+    ├── eda/: Análise exploratória
+    ├── features/: Engenharia de features
+    ├── inference/: Lógica de predição
+    ├── models/: Modelos e escaladores
+    ├── schemas/: Schemas de requisição
+    └── utils/: Utilitários
+
+static/
+    Arquivos estáticos da aplicação web (CSS)
+
+templates/
+    Templates HTML para a interface web
+
+util/
+    Utilitários gerais (logging, configurações)
+
+
+================================================================================
+                            ARQUIVOS DE CONFIGURAÇÃO
+================================================================================
+
+app.py                              - Aplicação principal (Flask/FastAPI)
+Dockerfile                          - Configuração do container Docker
+requirements.txt                    - Dependências Python gerais
+requirements_docker_fastapi.txt     - Dependências para FastAPI em Docker
+requirements_docker_flask.txt       - Dependências para Flask em Docker
+README.md                           - Documentação principal
+README_ant.md                       - Documentação anterior
+AGENT_CONTEXT.md                    - Contexto do agente
+ESTRUTURA_PROJETO.txt               - Estrutura anterior do projeto
+ESTRUTURA_COMPLETA.txt              - Este arquivo (estrutura completa)
+teste.txt                           - Arquivo de teste
+
+
+================================================================================
+                              FIM DA ESTRUTURA
+================================================================================
