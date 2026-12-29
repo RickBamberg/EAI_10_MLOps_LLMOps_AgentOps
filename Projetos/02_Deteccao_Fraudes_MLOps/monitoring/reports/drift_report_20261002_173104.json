@@ -1,0 +1,218 @@
+{
+  "timestamp": "2026-10-02T17:31:04.494396",
+  "model_version": "v3",
+  "window_days": 1,
+  "data_drift": {
+    "features": {
+      "amount": {
+        "tipo": "continua",
+        "psi": 0.32739920779755183,
+        "ks_statistic": 0.22597373422420197,
+        "ks_pvalue": 3.578941034670291e-115,
+        "mean_baseline": 38.4266312,
+        "mean_production": 61.26638455827766,
+        "mean_change_pct": 59.43730336235578,
+        "median_baseline": 27.01,
+        "median_production": 39.400000000000006,
+        "median_change_pct": 45.87189929655685
+      },
+      "age": {
+        "tipo": "discreta",
+        "psi": 0.4014747128405647,
+        "ks_statistic": 0.18338699331848551,
+        "ks_pvalue": 1.0509250523441981e-75,
+        "mean_baseline": 3.00354,
+        "mean_production": 3.3674832962138086,
+        "mean_change_pct": 12.117144976055204,
+        "median_baseline": 3.0,
+        "median_production": 3.0,
+        "median_change_pct": 0.0
+      },
+      "gender_encoded": {
+        "tipo": "discreta",
+        "psi": 0.14263322681858132,
+        "ks_statistic": 0.1828926800296956,
+        "ks_pvalue": 2.6903448348472865e-75,
+        "mean_baseline": 1.45016,
+        "mean_production": 1.6343726800296956,
+        "mean_change_pct": 12.70292105903457,
+        "median_baseline": 1.0,
+        "median_production": 2.0,
+        "median_change_pct": 100.0
+      },
+      "category_encoded": {
+        "tipo": "discreta",
+        "psi": 0.48573251625953984,
+        "ks_statistic": 0.09330965107646627,
+        "ks_pvalue": 8.094938422162723e-20,
+        "mean_baseline": 11.07374,
+        "mean_production": 11.159242761692651,
+        "mean_change_pct": 0.7721218097286937,
+        "median_baseline": 12.0,
+        "median_production": 12.0,
+        "median_change_pct": 0.0
+      },
+      "qtd_transacoes": {
+        "tipo": "discreta",
+        "psi": 0.004441327218976412,
+        "ks_statistic": 0.010591551596139559,
+        "ks_pvalue": 0.933685916977198,
+        "mean_baseline": 0.04088,
+        "mean_production": 0.028210838901262063,
+        "mean_change_pct": 30.99109857812607,
+        "median_baseline": 0.0,
+        "median_production": 0.0,
+        "median_change_pct": 0.0
+      },
+      "alert_freq": {
+        "tipo": "discreta",
+        "psi": 0.00012875543299872808,
+        "ks_statistic": 2.0000000000020002e-05,
+        "ks_pvalue": 1.0,
+        "mean_baseline": 2e-05,
+        "mean_production": 0.0,
+        "mean_change_pct": 100.0,
+        "median_baseline": 0.0,
+        "median_production": 0.0,
+        "median_change_pct": 0.0
+      },
+      "alert_valor": {
+        "tipo": "discreta",
+        "psi": 0.00993013773186499,
+        "ks_statistic": 0.02027450631031924,
+        "ks_pvalue": 0.2408815338443826,
+        "mean_baseline": 0.03392,
+        "mean_production": 0.054194506310319225,
+        "mean_change_pct": 59.77153982995055,
+        "median_baseline": 0.0,
+        "median_production": 0.0,
+        "median_change_pct": 0.0
+      },
+      "valor_relativo_cliente": {
+        "tipo": "continua",
+        "psi": 0.13592688413591353,
+        "ks_statistic": 0.14733863400148473,
+        "ks_pvalue": 6.782191425679739e-49,
+        "mean_baseline": 537218.6277103446,
+        "mean_production": 2584470.5708208275,
+        "mean_change_pct": 381.0835733369826,
+        "median_baseline": 0.7874876225026411,
+        "median_production": 1.0225242364595208,
+        "median_change_pct": 29.846388341943925
+      },
+      "amount_media_5steps": {
+        "tipo": "continua",
+        "psi": 0.720936590865721,
+        "ks_statistic": 0.35896151447661473,
+        "ks_pvalue": 2.185753107300505e-295,
+        "mean_baseline": 38.64623882666667,
+        "mean_production": 65.08599771096263,
+        "mean_change_pct": 68.41483074945965,
+        "median_baseline": 29.427,
+        "median_production": 44.816,
+        "median_change_pct": 52.29551092534068
+      },
+      "primeira_tx_merchant": {
+        "tipo": "discreta",
+        "psi": 0.00020768702821729088,
+        "ks_statistic": 0.0038649740163325674,
+        "ks_pvalue": 0.9999999999996748,
+        "mean_baseline": 0.07996,
+        "mean_production": 0.07609502598366741,
+        "mean_change_pct": 4.833634337584536,
+        "median_baseline": 0.0,
+        "median_production": 0.0,
+        "median_change_pct": 0.0
+      },
+      "num_zipcodes_cliente": {
+        "tipo": "discreta",
+        "psi": 3.567494583734478e-05,
+        "ks_statistic": 0.0005039049740163323,
+        "ks_pvalue": 1.0,
+        "mean_baseline": 0.99308,
+        "mean_production": 0.9925760950259837,
+        "mean_change_pct": 0.050741629477616255,
+        "median_baseline": 1.0,
+        "median_production": 1.0,
+        "median_change_pct": 0.0
+      }
+    },
+    "alertas": [
+      "amount: PSI=0.327",
+      "age: PSI=0.401",
+      "category_encoded: PSI=0.486",
+      "amount_media_5steps: PSI=0.721"
+    ],
+    "ignoradas": {
+      "mesma_localizacao": "constante no treino"
+    }
+  },
+  "prediction_drift": {
+    "mean_proba_baseline": 0.012078970615383313,
+    "mean_proba_production": 0.03271445143920067,
+    "mean_proba_change_pct": 170.83807454202096,
+    "fraud_rate_baseline": 0.008912918266016976,
+    "fraud_rate_production": 0.013734224201930215,
+    "fraud_rate_change_pct": 54.09346005339657,
+    "diagnostico": {
+      "distribuicao": {
+        "p10": 6.117057090928415e-05,
+        "p25": 7.326413197036754e-05,
+        "p50": 0.0002201844042852,
+        "p75": 0.011710649495184024,
+        "p90": 0.09611613123386385,
+        "p95": 0.12499148293225182,
+        "p99": 0.7014208586010784
+      },
+      "faixas_risco": {
+        "Baixo risco (< 0.1)": 2445,
+        "Risco moderado (0.1-0.3)": 193,
+        "Risco alto (0.3-0.7)": 29,
+        "Risco cr\u00edtico (\u2265 0.7)": 27
+      },
+      "features_suspeitas": [
+        {
+          "feature": "amount",
+          "diff": 0.09005595145403479,
+          "proba_q4": 0.10023970085907828,
+          "proba_q1_3": 0.010183749405043485
+        },
+        {
+          "feature": "category_encoded",
+          "diff": 0.07707599629338648,
+          "proba_q4": 0.023416122264979952,
+          "proba_q1_3": 0.10049211855836643
+        },
+        {
+          "feature": "valor_relativo_cliente",
+          "diff": 0.07293393230036004,
+          "proba_q4": 0.08740136429990121,
+          "proba_q1_3": 0.014467431999541177
+        },
+        {
+          "feature": "amount_media_5steps",
+          "diff": 0.056756481958084526,
+          "proba_q4": 0.07527127903954615,
+          "proba_q1_3": 0.018514797081461632
+        }
+      ]
+    }
+  },
+  "operational_performance": {
+    "latency": {
+      "mean": 67.4035708982925,
+      "p50": 64.38,
+      "p95": 81.45049999999999,
+      "p99": 151.47800000000154,
+      "max": 253.94
+    },
+    "volume": {
+      "total_predictions": 2694,
+      "predictions_per_day": 2694.0
+    }
+  },
+  "summary": {
+    "critical_alerts": 4,
+    "warnings": 2
+  }
+}

@@ -1,0 +1,4218 @@
+[
+  {
+    "request_id": "b2ba9849-92d0-4427-aa48-3ba06ee3b6af",
+    "timestamp": "2026-04-20T19:17:26.765485",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 99,
+      "amount": 99999.99,
+      "customer": "C_TEST",
+      "merchant": "M_TEST",
+      "category": "electronics",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "43fbf3d3-64db-410f-ba5b-cd7f5fd7cbd6",
+    "timestamp": "2026-04-20T19:25:19.359015",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 99,
+      "amount": 99999.99,
+      "customer": "C_FRAUDE_001",
+      "merchant": "M_RISKY",
+      "category": "electronics",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "398fa42e-6ed8-4ffb-a4ae-8018e3dc7b77",
+    "timestamp": "2026-04-20T19:25:21.954321",
+    "fraud_probability": 0.573119401595332,
+    "transaction": {
+      "step": 95,
+      "amount": 50000.0,
+      "customer": "C_FRAUDE_002",
+      "merchant": "M_SUSPECT",
+      "category": "jewelry",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "194cd39d-1e07-4669-bb37-393990528641",
+    "timestamp": "2026-04-20T19:25:24.545640",
+    "fraud_probability": 0.573119401595332,
+    "transaction": {
+      "step": 90,
+      "amount": 25000.0,
+      "customer": "C_FRAUDE_003",
+      "merchant": "M_ONLINE",
+      "category": "travel",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2307390c-7f83-4be6-92d0-9270c4eed57c",
+    "timestamp": "2026-04-20T19:25:27.165419",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 85,
+      "amount": 15000.0,
+      "customer": "C_NORMAL_001",
+      "merchant": "M_STORE",
+      "category": "fashion",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "80495f4b-0151-4420-92b1-41c3a80d40bc",
+    "timestamp": "2026-04-20T19:25:29.791700",
+    "fraud_probability": 0.4149273111998517,
+    "transaction": {
+      "step": 50,
+      "amount": 1000.0,
+      "customer": "C_NORMAL_002",
+      "merchant": "M_SAFE",
+      "category": "groceries",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b0d700d8-877d-412b-a502-708e3061fd80",
+    "timestamp": "2026-04-20T19:25:32.420441",
+    "fraud_probability": 0.4149273111998517,
+    "transaction": {
+      "step": 30,
+      "amount": 500.0,
+      "customer": "C_NORMAL_003",
+      "merchant": "M_SAFE",
+      "category": "groceries",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "e5eb44ff-fa2f-4256-9ea0-8f1f1d36218d",
+    "timestamp": "2026-04-20T19:25:35.031149",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 98,
+      "amount": 75000.0,
+      "customer": "C_FRAUDE_004",
+      "merchant": "M_CRYPTO",
+      "category": "technology",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "d880def4-0d71-4319-a0ee-e90354dc0acf",
+    "timestamp": "2026-04-20T19:25:37.641901",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 70,
+      "amount": 8000.0,
+      "customer": "C_SUSPECT_001",
+      "merchant": "M_NEW",
+      "category": "electronics",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "0a2a4a31-d800-414e-89c3-40333a7be969",
+    "timestamp": "2026-04-20T19:25:40.249638",
+    "fraud_probability": 0.573119401595332,
+    "transaction": {
+      "step": 100,
+      "amount": 120000.0,
+      "customer": "C_FRAUDE_005",
+      "merchant": "M_LUXURY",
+      "category": "jewelry",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2fd7f8e1-26a7-439e-9873-81b5ccbccb8e",
+    "timestamp": "2026-04-20T19:25:42.872513",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 20,
+      "amount": 200.0,
+      "customer": "C_NORMAL_004",
+      "merchant": "M_COFFEE",
+      "category": "food",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ea4e9626-0a17-42cb-a401-28e2b9481205",
+    "timestamp": "2026-04-21T10:00:14.275189",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 99,
+      "amount": 99999.99,
+      "customer": "C_FRAUDE_001",
+      "merchant": "M_RISKY",
+      "category": "electronics",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "159e1b36-b50b-4374-a747-df7df42d4db0",
+    "timestamp": "2026-04-21T10:00:16.867547",
+    "fraud_probability": 0.573119401595332,
+    "transaction": {
+      "step": 95,
+      "amount": 50000.0,
+      "customer": "C_FRAUDE_002",
+      "merchant": "M_SUSPECT",
+      "category": "jewelry",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "138152fc-b4b7-4fc0-9505-e26e7320c3e4",
+    "timestamp": "2026-04-21T10:00:19.483186",
+    "fraud_probability": 0.573119401595332,
+    "transaction": {
+      "step": 90,
+      "amount": 25000.0,
+      "customer": "C_FRAUDE_003",
+      "merchant": "M_ONLINE",
+      "category": "travel",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "acf578b1-724a-41e9-9fc3-8774e3ec456e",
+    "timestamp": "2026-04-21T10:00:22.083373",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 85,
+      "amount": 15000.0,
+      "customer": "C_NORMAL_001",
+      "merchant": "M_STORE",
+      "category": "fashion",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "203f9d0b-4d95-4e8f-af35-571b8eaa2c0e",
+    "timestamp": "2026-04-21T10:00:24.715421",
+    "fraud_probability": 0.4149273111998517,
+    "transaction": {
+      "step": 50,
+      "amount": 1000.0,
+      "customer": "C_NORMAL_002",
+      "merchant": "M_SAFE",
+      "category": "groceries",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "e7ef4a25-8dc7-4bdf-b1d1-e7c4de88791d",
+    "timestamp": "2026-04-21T10:00:27.362174",
+    "fraud_probability": 0.4149273111998517,
+    "transaction": {
+      "step": 30,
+      "amount": 500.0,
+      "customer": "C_NORMAL_003",
+      "merchant": "M_SAFE",
+      "category": "groceries",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "311b751d-15a1-48b2-aa66-42c9f9168f1e",
+    "timestamp": "2026-04-21T10:00:29.992751",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 98,
+      "amount": 75000.0,
+      "customer": "C_FRAUDE_004",
+      "merchant": "M_CRYPTO",
+      "category": "technology",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "0aaa1d1d-678d-46c9-84ef-86a627fd26f3",
+    "timestamp": "2026-04-21T10:00:32.614859",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 70,
+      "amount": 8000.0,
+      "customer": "C_SUSPECT_001",
+      "merchant": "M_NEW",
+      "category": "electronics",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "7cfdc21b-78c6-43ec-8305-6b9bac953738",
+    "timestamp": "2026-04-21T10:00:35.236885",
+    "fraud_probability": 0.573119401595332,
+    "transaction": {
+      "step": 100,
+      "amount": 120000.0,
+      "customer": "C_FRAUDE_005",
+      "merchant": "M_LUXURY",
+      "category": "jewelry",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b1e81b5e-4d54-43da-baab-924095cf31d5",
+    "timestamp": "2026-04-21T10:00:37.846793",
+    "fraud_probability": 0.4201904690945885,
+    "transaction": {
+      "step": 20,
+      "amount": 200.0,
+      "customer": "C_NORMAL_004",
+      "merchant": "M_COFFEE",
+      "category": "food",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": null,
+      "age": null
+    },
+    "processed": false
+  },
+  {
+    "request_id": "cc4592f9-86eb-44eb-89c9-c53813ad21af",
+    "timestamp": "2026-10-01T16:44:54.881364",
+    "fraud_probability": 0.9798573727594748,
+    "transaction": {
+      "step": 10,
+      "amount": 950.0,
+      "customer": "C123",
+      "merchant": "M456",
+      "category": "es_food",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "8989726c-447e-4486-a4a0-9fd63ca6896b",
+    "timestamp": "2026-10-01T16:51:43.850297",
+    "fraud_probability": 0.952864380784895,
+    "transaction": {
+      "step": 11,
+      "amount": 950.0,
+      "customer": "C123",
+      "merchant": "M456",
+      "category": "es_food",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2f6c7be1-1ca9-4e4d-9755-7e3620fdc38f",
+    "timestamp": "2026-10-01T17:20:07.138400",
+    "fraud_probability": 0.9187056831723031,
+    "transaction": {
+      "step": 13,
+      "amount": 382.54,
+      "customer": "C612230385",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "eb0c5825-7842-4a35-921d-880a437087aa",
+    "timestamp": "2026-10-01T17:20:07.344963",
+    "fraud_probability": 0.6441186233204772,
+    "transaction": {
+      "step": 48,
+      "amount": 398.18,
+      "customer": "C612230385",
+      "merchant": "M2122776122",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "0e9bff40-d7ce-4c20-bc24-a0ed80bc206f",
+    "timestamp": "2026-10-02T17:21:15.814099",
+    "fraud_probability": 0.9386323572000228,
+    "transaction": {
+      "step": 25,
+      "amount": 327.65,
+      "customer": "C276409392",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f277588f-20b8-4dfd-ae31-e1830dc98ba0",
+    "timestamp": "2026-10-02T17:21:20.061845",
+    "fraud_probability": 0.8958194455625805,
+    "transaction": {
+      "step": 28,
+      "amount": 380.42,
+      "customer": "C1018153896",
+      "merchant": "M1294758098",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a3b689d4-1753-4dfd-92f3-27eca5ccb358",
+    "timestamp": "2026-10-02T17:22:01.671576",
+    "fraud_probability": 0.97481919695054,
+    "transaction": {
+      "step": 60,
+      "amount": 762.57,
+      "customer": "C624012210",
+      "merchant": "M2122776122",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "5bd2c18f-434b-4e1f-9a5a-44e22730e06b",
+    "timestamp": "2026-10-02T17:22:09.853919",
+    "fraud_probability": 0.9083497154802808,
+    "transaction": {
+      "step": 66,
+      "amount": 213.72,
+      "customer": "C624012210",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "7afe4b99-871f-475b-8736-02244ae45810",
+    "timestamp": "2026-10-02T17:23:09.719184",
+    "fraud_probability": 0.9831479466189922,
+    "transaction": {
+      "step": 110,
+      "amount": 855.7,
+      "customer": "C616715154",
+      "merchant": "M1873032707",
+      "category": "es_hotelservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "eda5f67e-bee2-4b0a-a21e-ca124b1cd916",
+    "timestamp": "2026-10-02T17:23:11.864386",
+    "fraud_probability": 0.9805822720060716,
+    "transaction": {
+      "step": 112,
+      "amount": 584.52,
+      "customer": "C616715154",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ad72be9d-8be0-4405-94f7-5df2119e48c8",
+    "timestamp": "2026-10-02T17:23:15.753725",
+    "fraud_probability": 0.98463999089808,
+    "transaction": {
+      "step": 115,
+      "amount": 565.32,
+      "customer": "C616715154",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2ed8c730-0965-4cc6-8238-057612666896",
+    "timestamp": "2026-10-02T17:23:19.560005",
+    "fraud_probability": 0.8767604188226426,
+    "transaction": {
+      "step": 117,
+      "amount": 269.68,
+      "customer": "C616715154",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b7d97d61-96cf-4c33-a70c-fe90940d43a3",
+    "timestamp": "2026-10-02T17:23:19.713805",
+    "fraud_probability": 0.8807222042936482,
+    "transaction": {
+      "step": 117,
+      "amount": 277.75,
+      "customer": "C616715154",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "e5d54035-3cdb-487a-8b41-df7b822bdfef",
+    "timestamp": "2026-10-02T17:23:19.977528",
+    "fraud_probability": 0.8512146514680287,
+    "transaction": {
+      "step": 117,
+      "amount": 320.95,
+      "customer": "C1018153896",
+      "merchant": "M3697346",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "23c1882d-58d1-478c-8367-53a0bd1690a8",
+    "timestamp": "2026-10-02T17:23:21.844342",
+    "fraud_probability": 0.9739409516744881,
+    "transaction": {
+      "step": 119,
+      "amount": 437.25,
+      "customer": "C616715154",
+      "merchant": "M923029380",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "3becf008-7a5e-4c5b-bd37-acdb2c85779d",
+    "timestamp": "2026-10-02T17:23:22.399136",
+    "fraud_probability": 0.7789773228568255,
+    "transaction": {
+      "step": 119,
+      "amount": 268.03,
+      "customer": "C616715154",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "fc2ef781-794b-475e-8b35-ed50754db522",
+    "timestamp": "2026-10-02T17:23:28.040427",
+    "fraud_probability": 0.9818097743096665,
+    "transaction": {
+      "step": 123,
+      "amount": 405.75,
+      "customer": "C616715154",
+      "merchant": "M1873032707",
+      "category": "es_hotelservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2d871546-cadc-422e-a304-af044dad73ad",
+    "timestamp": "2026-10-02T17:23:36.078155",
+    "fraud_probability": 0.6846626639455918,
+    "transaction": {
+      "step": 128,
+      "amount": 901.77,
+      "customer": "C624012210",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "730fa5fa-1107-4cea-a35c-a878a917cac5",
+    "timestamp": "2026-10-02T17:23:42.529326",
+    "fraud_probability": 0.8331644994738836,
+    "transaction": {
+      "step": 133,
+      "amount": 331.63,
+      "customer": "C616715154",
+      "merchant": "M151143676",
+      "category": "es_barsandrestaurants",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "22f011d8-9487-40d4-8bbb-0bfcabaee433",
+    "timestamp": "2026-10-02T17:23:47.892177",
+    "fraud_probability": 0.9034048273020585,
+    "transaction": {
+      "step": 136,
+      "amount": 467.0,
+      "customer": "C616715154",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a6da9761-3e0d-4d30-a568-b7d308b0fe3f",
+    "timestamp": "2026-10-02T17:23:53.431873",
+    "fraud_probability": 0.98561142115482,
+    "transaction": {
+      "step": 140,
+      "amount": 3060.24,
+      "customer": "C616715154",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "d02cd473-dbab-409b-a571-348d6a4b664f",
+    "timestamp": "2026-10-02T17:23:55.508001",
+    "fraud_probability": 0.9602054046657463,
+    "transaction": {
+      "step": 141,
+      "amount": 380.08,
+      "customer": "C616715154",
+      "merchant": "M2122776122",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "80f39e5e-98b9-41b8-abad-75f78a1ef9f8",
+    "timestamp": "2026-10-02T17:23:58.628372",
+    "fraud_probability": 0.8829442735209462,
+    "transaction": {
+      "step": 143,
+      "amount": 299.59,
+      "customer": "C616715154",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "47d4ca82-f685-43ee-94f2-096fea10d19f",
+    "timestamp": "2026-10-02T17:24:00.309456",
+    "fraud_probability": 0.9513787462300606,
+    "transaction": {
+      "step": 144,
+      "amount": 305.46,
+      "customer": "C616715154",
+      "merchant": "M855959430",
+      "category": "es_hyper",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "3cfc5370-6826-464a-857e-6aba708edf39",
+    "timestamp": "2026-10-02T17:24:01.856744",
+    "fraud_probability": 0.9651139169632134,
+    "transaction": {
+      "step": 146,
+      "amount": 389.82,
+      "customer": "C616715154",
+      "merchant": "M3697346",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "1922434a-0b55-4769-bcdd-d5be11125a99",
+    "timestamp": "2026-10-02T17:24:05.031407",
+    "fraud_probability": 0.604763032039841,
+    "transaction": {
+      "step": 148,
+      "amount": 201.43,
+      "customer": "C616715154",
+      "merchant": "M2122776122",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a9998228-6f21-446a-8c68-930b347f140a",
+    "timestamp": "2026-10-02T17:24:09.994030",
+    "fraud_probability": 0.9796961995917972,
+    "transaction": {
+      "step": 151,
+      "amount": 875.47,
+      "customer": "C616715154",
+      "merchant": "M2011752106",
+      "category": "es_hotelservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "310ebcd4-a71a-4860-b71c-f7a99501d6a3",
+    "timestamp": "2026-10-02T17:24:10.077601",
+    "fraud_probability": 0.7786308230367939,
+    "transaction": {
+      "step": 151,
+      "amount": 170.92,
+      "customer": "C616715154",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "949ad081-4de4-4355-938a-58d596d0b9d5",
+    "timestamp": "2026-10-02T17:24:13.033695",
+    "fraud_probability": 0.9964739405392521,
+    "transaction": {
+      "step": 153,
+      "amount": 6110.23,
+      "customer": "C616715154",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "0ee1c5e8-b8eb-4763-ad1e-882ecbf543db",
+    "timestamp": "2026-10-02T17:24:24.015776",
+    "fraud_probability": 0.7105967731125729,
+    "transaction": {
+      "step": 159,
+      "amount": 263.52,
+      "customer": "C616715154",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "6b59e70c-1ca7-4dd0-8e27-c8e54db7ba11",
+    "timestamp": "2026-10-02T17:24:24.189179",
+    "fraud_probability": 0.9832164600455572,
+    "transaction": {
+      "step": 159,
+      "amount": 996.32,
+      "customer": "C276409392",
+      "merchant": "M857378720",
+      "category": "es_hotelservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f59fbcbe-bf1d-435d-8f20-7658461b6ed7",
+    "timestamp": "2026-10-02T17:24:33.574829",
+    "fraud_probability": 0.9268104997355334,
+    "transaction": {
+      "step": 166,
+      "amount": 1097.89,
+      "customer": "C616715154",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a31dde05-af25-4fbc-8d05-cc2f0b9dd304",
+    "timestamp": "2026-10-02T17:24:39.620604",
+    "fraud_probability": 0.6016671972304687,
+    "transaction": {
+      "step": 169,
+      "amount": 146.65,
+      "customer": "C616715154",
+      "merchant": "M17379832",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "e66a2864-d76e-499f-a844-37ffdd400a03",
+    "timestamp": "2026-10-02T17:24:40.022452",
+    "fraud_probability": 0.9384973803760138,
+    "transaction": {
+      "step": 170,
+      "amount": 339.73,
+      "customer": "C616715154",
+      "merchant": "M1198415165",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "66afbaad-8e86-4c24-bb97-27508ce02cad",
+    "timestamp": "2026-10-02T17:24:44.719072",
+    "fraud_probability": 0.9710009145069612,
+    "transaction": {
+      "step": 173,
+      "amount": 4031.69,
+      "customer": "C616715154",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "96cbca01-07cb-424d-974e-a1416d86cf0e",
+    "timestamp": "2026-10-02T17:24:48.760476",
+    "fraud_probability": 0.6403434127431832,
+    "transaction": {
+      "step": 176,
+      "amount": 198.89,
+      "customer": "C616715154",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c466998f-6a91-4a46-8400-eef4defe2062",
+    "timestamp": "2026-10-02T17:24:52.852164",
+    "fraud_probability": 0.907378579916514,
+    "transaction": {
+      "step": 179,
+      "amount": 459.82,
+      "customer": "C616715154",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ebe02f2e-0a8b-4355-a578-d96f7ab4eb79",
+    "timestamp": "2026-10-02T17:27:33.002391",
+    "fraud_probability": 0.9577733696560483,
+    "transaction": {
+      "step": 6,
+      "amount": 6142.59,
+      "customer": "C1799589925",
+      "merchant": "M495352832",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "bfc452c8-5f0d-4759-b7ab-3cca8bc7f6b9",
+    "timestamp": "2026-10-02T17:27:45.797476",
+    "fraud_probability": 0.9050123724360316,
+    "transaction": {
+      "step": 21,
+      "amount": 3570.95,
+      "customer": "C1242686524",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "9010068b-5dca-48b1-9b82-b3060b854704",
+    "timestamp": "2026-10-02T17:27:49.208579",
+    "fraud_probability": 0.9607476881108014,
+    "transaction": {
+      "step": 24,
+      "amount": 431.43,
+      "customer": "C502238060",
+      "merchant": "M17379832",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "1c3f67c7-f66b-4497-ab69-5fc2be613e16",
+    "timestamp": "2026-10-02T17:28:00.604633",
+    "fraud_probability": 0.805798952217261,
+    "transaction": {
+      "step": 34,
+      "amount": 587.38,
+      "customer": "C1799589925",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "43c03098-8680-4595-b788-39936c9db71a",
+    "timestamp": "2026-10-02T17:28:43.622308",
+    "fraud_probability": 0.7279568241962519,
+    "transaction": {
+      "step": 78,
+      "amount": 291.4,
+      "customer": "C502238060",
+      "merchant": "M547558035",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "9e19c399-278c-4a67-8174-466fe75b9eb6",
+    "timestamp": "2026-10-02T17:28:56.553482",
+    "fraud_probability": 0.833682941198188,
+    "transaction": {
+      "step": 91,
+      "amount": 450.45,
+      "customer": "C1973547259",
+      "merchant": "M1913465890",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "da87b56e-3396-4879-a549-bf81ed41b3f6",
+    "timestamp": "2026-10-02T17:29:06.260588",
+    "fraud_probability": 0.9184375080726762,
+    "transaction": {
+      "step": 101,
+      "amount": 972.1,
+      "customer": "C1709958311",
+      "merchant": "M855959430",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "93414050-587b-4372-b232-c65c7a8c9bf0",
+    "timestamp": "2026-10-02T17:29:18.102160",
+    "fraud_probability": 0.936332139581301,
+    "transaction": {
+      "step": 112,
+      "amount": 512.33,
+      "customer": "C936853935",
+      "merchant": "M1400236507",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "09ba8926-fd38-473b-8d69-39630331ed7c",
+    "timestamp": "2026-10-02T17:29:28.718608",
+    "fraud_probability": 0.9380744708670211,
+    "transaction": {
+      "step": 122,
+      "amount": 377.9,
+      "customer": "C502238060",
+      "merchant": "M547558035",
+      "category": "es_fashion",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b6a4f3a5-ea32-4325-99b2-5841501e1886",
+    "timestamp": "2026-10-02T17:29:30.252744",
+    "fraud_probability": 0.6753378462823839,
+    "transaction": {
+      "step": 123,
+      "amount": 413.22,
+      "customer": "C1677202028",
+      "merchant": "M1913465890",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f8f12a4c-8455-4a6b-b853-5004ea35ce71",
+    "timestamp": "2026-10-02T17:29:32.334153",
+    "fraud_probability": 0.9061040692824693,
+    "transaction": {
+      "step": 125,
+      "amount": 597.75,
+      "customer": "C936853935",
+      "merchant": "M1053599405",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a09cdbfc-577c-45ca-b6cf-34c2b7ab287c",
+    "timestamp": "2026-10-02T17:29:39.426075",
+    "fraud_probability": 0.8767386799389463,
+    "transaction": {
+      "step": 131,
+      "amount": 346.48,
+      "customer": "C1973547259",
+      "merchant": "M349281107",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "9cfd1375-9c4c-4bda-8365-0d60d9db63dd",
+    "timestamp": "2026-10-02T17:29:39.831941",
+    "fraud_probability": 0.9709807636601431,
+    "transaction": {
+      "step": 131,
+      "amount": 1497.02,
+      "customer": "C1432191075",
+      "merchant": "M17379832",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 0
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b6b9f719-d812-445c-857a-89c505b847c1",
+    "timestamp": "2026-10-02T17:29:40.507679",
+    "fraud_probability": 0.8980541125348703,
+    "transaction": {
+      "step": 132,
+      "amount": 502.95,
+      "customer": "C413242191",
+      "merchant": "M1053599405",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "8cc08a0a-7ee5-4fd4-b9d4-a33d1aeea0fe",
+    "timestamp": "2026-10-02T17:29:44.992378",
+    "fraud_probability": 0.8055995597774975,
+    "transaction": {
+      "step": 136,
+      "amount": 200.25,
+      "customer": "C502238060",
+      "merchant": "M547558035",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "8d40334d-fb70-4d1c-a702-15f3ff2d5297",
+    "timestamp": "2026-10-02T17:29:46.142184",
+    "fraud_probability": 0.9610071168044957,
+    "transaction": {
+      "step": 137,
+      "amount": 544.25,
+      "customer": "C1688605578",
+      "merchant": "M1053599405",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "782ddbe5-6bd0-4da5-aa18-b06cee2f9920",
+    "timestamp": "2026-10-02T17:29:49.109318",
+    "fraud_probability": 0.8141777986384217,
+    "transaction": {
+      "step": 140,
+      "amount": 455.38,
+      "customer": "C1968779147",
+      "merchant": "M1053599405",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "21fc48cb-09ac-4c76-b94e-4b246e961514",
+    "timestamp": "2026-10-02T17:29:52.106501",
+    "fraud_probability": 0.9501860260058368,
+    "transaction": {
+      "step": 142,
+      "amount": 983.08,
+      "customer": "C1709958311",
+      "merchant": "M1053599405",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c7953076-d25a-4d6d-a8c7-9de588722b07",
+    "timestamp": "2026-10-02T17:29:52.189734",
+    "fraud_probability": 0.9023405164865297,
+    "transaction": {
+      "step": 142,
+      "amount": 605.6,
+      "customer": "C1709958311",
+      "merchant": "M1913465890",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "29636421-08f0-4e4f-a82f-65071f6ef4b4",
+    "timestamp": "2026-10-02T17:29:56.792426",
+    "fraud_probability": 0.9795609008016707,
+    "transaction": {
+      "step": 147,
+      "amount": 679.82,
+      "customer": "C1709958311",
+      "merchant": "M17379832",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "6f9a63d7-a4d4-4641-9fd2-cec698149bcc",
+    "timestamp": "2026-10-02T17:29:57.455297",
+    "fraud_probability": 0.675457571024756,
+    "transaction": {
+      "step": 147,
+      "amount": 378.82,
+      "customer": "C413242191",
+      "merchant": "M1053599405",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "78e870fa-8dda-49cc-8d28-7c59570d2058",
+    "timestamp": "2026-10-02T17:29:57.567758",
+    "fraud_probability": 0.8413880225420074,
+    "transaction": {
+      "step": 147,
+      "amount": 435.68,
+      "customer": "C413242191",
+      "merchant": "M1913465890",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "d5559661-501d-4f79-8000-fa325641e845",
+    "timestamp": "2026-10-02T17:29:58.383941",
+    "fraud_probability": 0.9011430876533655,
+    "transaction": {
+      "step": 148,
+      "amount": 508.72,
+      "customer": "C936853935",
+      "merchant": "M1053599405",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a585503f-47bd-4f7f-ad70-62b6ddcb827e",
+    "timestamp": "2026-10-02T17:30:04.277686",
+    "fraud_probability": 0.9013792933255224,
+    "transaction": {
+      "step": 154,
+      "amount": 570.2,
+      "customer": "C1242686524",
+      "merchant": "M1946091778",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "cc400cc5-fb7b-4c36-b3d0-10e4a2fa565f",
+    "timestamp": "2026-10-02T17:30:05.055411",
+    "fraud_probability": 0.6589053372663889,
+    "transaction": {
+      "step": 154,
+      "amount": 490.88,
+      "customer": "C2123693067",
+      "merchant": "M1053599405",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c5904708-cb1f-4004-9c1c-0debf626a629",
+    "timestamp": "2026-10-02T17:30:12.752729",
+    "fraud_probability": 0.9976103491805383,
+    "transaction": {
+      "step": 161,
+      "amount": 779.78,
+      "customer": "C502238060",
+      "merchant": "M1741626453",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "606de6a7-8058-4a7a-9051-35c81feeb53d",
+    "timestamp": "2026-10-02T17:30:15.426354",
+    "fraud_probability": 0.829407038719529,
+    "transaction": {
+      "step": 163,
+      "amount": 417.18,
+      "customer": "C936853935",
+      "merchant": "M1053599405",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "84de8264-ae3a-4aaa-a83a-6f29fe4ba4f3",
+    "timestamp": "2026-10-02T17:30:16.207636",
+    "fraud_probability": 0.8801921030023183,
+    "transaction": {
+      "step": 164,
+      "amount": 334.15,
+      "customer": "C1709958311",
+      "merchant": "M855959430",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "4fe223dc-491e-44fa-bb3d-3f66edc331a5",
+    "timestamp": "2026-10-02T17:30:31.365102",
+    "fraud_probability": 0.6994235278573506,
+    "transaction": {
+      "step": 177,
+      "amount": 311.82,
+      "customer": "C936853935",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "3dd54cb6-4827-4347-9871-06f961d4e6f2",
+    "timestamp": "2026-10-02T17:30:31.444332",
+    "fraud_probability": 0.9423439077612198,
+    "transaction": {
+      "step": 177,
+      "amount": 519.35,
+      "customer": "C936853935",
+      "merchant": "M1416436880",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f6a13e17-9caa-43fa-b15b-0006d9699ada",
+    "timestamp": "2026-10-02T17:30:33.332215",
+    "fraud_probability": 0.8152742048385714,
+    "transaction": {
+      "step": 178,
+      "amount": 321.73,
+      "customer": "C1677202028",
+      "merchant": "M1946091778",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2afc5d4f-b166-4778-af00-a1053e5d2708",
+    "timestamp": "2026-10-05T10:04:16.537810",
+    "fraud_probability": 0.9424556915019875,
+    "transaction": {
+      "step": 5,
+      "amount": 368.73,
+      "customer": "C1931900243",
+      "merchant": "M3697346",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b3877f51-e4db-411f-bff5-962dad33073c",
+    "timestamp": "2026-10-05T10:04:17.831777",
+    "fraud_probability": 0.9637568338206225,
+    "transaction": {
+      "step": 6,
+      "amount": 2981.86,
+      "customer": "C1931900243",
+      "merchant": "M495352832",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "866d4bbe-1643-41a0-9b01-a36758c3293a",
+    "timestamp": "2026-10-05T10:04:22.061864",
+    "fraud_probability": 0.9653377661417831,
+    "transaction": {
+      "step": 10,
+      "amount": 604.59,
+      "customer": "C1931900243",
+      "merchant": "M209847108",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "e9a99833-1a09-4633-b1c4-789995b43cda",
+    "timestamp": "2026-10-05T10:04:23.553764",
+    "fraud_probability": 0.839636625820062,
+    "transaction": {
+      "step": 11,
+      "amount": 304.17,
+      "customer": "C1931900243",
+      "merchant": "M78078399",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "361522f6-af38-4740-9afb-b97b40babc1e",
+    "timestamp": "2026-10-05T10:04:25.621309",
+    "fraud_probability": 0.9499824909678181,
+    "transaction": {
+      "step": 13,
+      "amount": 507.18,
+      "customer": "C1906711479",
+      "merchant": "M1535107174",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "049e594e-459c-4506-b682-064122c32790",
+    "timestamp": "2026-10-05T10:04:48.977855",
+    "fraud_probability": 0.6645538614400897,
+    "transaction": {
+      "step": 31,
+      "amount": 383.84,
+      "customer": "C644541754",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "4fd5176a-1afd-402e-82f1-656cd5f335ea",
+    "timestamp": "2026-10-05T10:04:58.879227",
+    "fraud_probability": 0.984285879686903,
+    "transaction": {
+      "step": 42,
+      "amount": 6590.61,
+      "customer": "C644541754",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "762f7411-de3a-4992-80c7-993105cc2bb0",
+    "timestamp": "2026-10-05T10:05:01.634973",
+    "fraud_probability": 0.9171695806382436,
+    "transaction": {
+      "step": 45,
+      "amount": 417.81,
+      "customer": "C644541754",
+      "merchant": "M923029380",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a363b104-f9d4-4a08-bf49-751d5e97ec91",
+    "timestamp": "2026-10-05T10:05:04.051853",
+    "fraud_probability": 0.9876097833821198,
+    "transaction": {
+      "step": 47,
+      "amount": 791.45,
+      "customer": "C644541754",
+      "merchant": "M1741626453",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "1308d72e-9bdb-47c6-8485-28e420638940",
+    "timestamp": "2026-10-05T10:05:39.303072",
+    "fraud_probability": 0.9485575339749337,
+    "transaction": {
+      "step": 80,
+      "amount": 494.31,
+      "customer": "C644541754",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "051fb377-f57d-4065-bfed-f132c1ae5f65",
+    "timestamp": "2026-10-05T10:05:45.652360",
+    "fraud_probability": 0.9272005514684281,
+    "transaction": {
+      "step": 86,
+      "amount": 713.89,
+      "customer": "C915430510",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "7c0ca3f8-f587-4fe3-953a-e2d5e2d86bdb",
+    "timestamp": "2026-10-05T10:06:27.191476",
+    "fraud_probability": 0.9443296519260813,
+    "transaction": {
+      "step": 120,
+      "amount": 474.97,
+      "customer": "C1158029630",
+      "merchant": "M1888755466",
+      "category": "es_otherservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "3940f1d0-b37e-4f60-af66-cb4d61e305d0",
+    "timestamp": "2026-10-05T10:06:34.995233",
+    "fraud_probability": 0.9603668873195886,
+    "transaction": {
+      "step": 126,
+      "amount": 382.85,
+      "customer": "C1656381290",
+      "merchant": "M1888755466",
+      "category": "es_otherservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ffddf427-d94c-422d-989a-7da4a7b646f7",
+    "timestamp": "2026-10-05T10:06:48.446804",
+    "fraud_probability": 0.892237885238177,
+    "transaction": {
+      "step": 136,
+      "amount": 366.32,
+      "customer": "C915430510",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a9d2b977-d326-4c65-ac19-1902e680291f",
+    "timestamp": "2026-10-05T10:06:50.833331",
+    "fraud_probability": 0.9685716916378913,
+    "transaction": {
+      "step": 138,
+      "amount": 482.35,
+      "customer": "C1931900243",
+      "merchant": "M1198415165",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "8c8964c2-f533-4a9b-8f7d-055fc7c2d27b",
+    "timestamp": "2026-10-05T10:07:01.078812",
+    "fraud_probability": 0.9639653623874866,
+    "transaction": {
+      "step": 146,
+      "amount": 537.56,
+      "customer": "C1214582637",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ec2ee3c6-94e3-4376-8d47-537e83f145ae",
+    "timestamp": "2026-10-05T10:07:15.280830",
+    "fraud_probability": 0.9706763794436067,
+    "transaction": {
+      "step": 157,
+      "amount": 1961.59,
+      "customer": "C915430510",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f0d40cff-1de7-46e2-9afa-b00385bbf5d4",
+    "timestamp": "2026-10-05T10:07:24.929156",
+    "fraud_probability": 0.9059519427651724,
+    "transaction": {
+      "step": 165,
+      "amount": 350.74,
+      "customer": "C495473039",
+      "merchant": "M1649169323",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "bcacccf5-8ca9-4875-b671-7480780c463b",
+    "timestamp": "2026-10-05T10:07:29.046857",
+    "fraud_probability": 0.9429294274341632,
+    "transaction": {
+      "step": 168,
+      "amount": 588.06,
+      "customer": "C495473039",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "7c3974b2-c552-46fe-905f-2bb93d7872fb",
+    "timestamp": "2026-10-05T10:07:30.062330",
+    "fraud_probability": 0.7649655720237137,
+    "transaction": {
+      "step": 169,
+      "amount": 283.13,
+      "customer": "C644541754",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f9bcf132-0c8e-410c-b5e1-50265b30536f",
+    "timestamp": "2026-10-05T11:03:50.860202",
+    "fraud_probability": 0.9424556915019876,
+    "transaction": {
+      "step": 5,
+      "amount": 368.73,
+      "customer": "C1931900243",
+      "merchant": "M3697346",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "6804df53-dcf8-4a6d-86b2-d2cbeac5c45c",
+    "timestamp": "2026-10-05T11:03:52.213123",
+    "fraud_probability": 0.9637568338206225,
+    "transaction": {
+      "step": 6,
+      "amount": 2981.86,
+      "customer": "C1931900243",
+      "merchant": "M495352832",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "d55782f5-9c39-452a-9c4b-09e097dbc160",
+    "timestamp": "2026-10-05T11:03:56.907064",
+    "fraud_probability": 0.9653377661417831,
+    "transaction": {
+      "step": 10,
+      "amount": 604.59,
+      "customer": "C1931900243",
+      "merchant": "M209847108",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "35198fa5-dbbb-4b7b-8b90-72db5bf4a624",
+    "timestamp": "2026-10-05T11:03:58.502541",
+    "fraud_probability": 0.839636625820062,
+    "transaction": {
+      "step": 11,
+      "amount": 304.17,
+      "customer": "C1931900243",
+      "merchant": "M78078399",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "595682d3-9627-41ba-9d94-cfeedaff9d0f",
+    "timestamp": "2026-10-05T11:04:00.332280",
+    "fraud_probability": 0.9499824909678181,
+    "transaction": {
+      "step": 13,
+      "amount": 507.18,
+      "customer": "C1906711479",
+      "merchant": "M1535107174",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c964bb85-c9bb-4e33-89d9-d0227d88a9a1",
+    "timestamp": "2026-10-05T11:04:23.133929",
+    "fraud_probability": 0.6645538614400899,
+    "transaction": {
+      "step": 31,
+      "amount": 383.84,
+      "customer": "C644541754",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "37114a9c-af14-476d-83b4-ac8588b60bfc",
+    "timestamp": "2026-10-05T11:04:34.368215",
+    "fraud_probability": 0.984285879686903,
+    "transaction": {
+      "step": 42,
+      "amount": 6590.61,
+      "customer": "C644541754",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b682e199-5905-472d-b328-1f5518758a42",
+    "timestamp": "2026-10-05T11:04:37.541787",
+    "fraud_probability": 0.9171695806382435,
+    "transaction": {
+      "step": 45,
+      "amount": 417.81,
+      "customer": "C644541754",
+      "merchant": "M923029380",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "e5d6f42a-f45f-49a9-ba82-278d6ca5001d",
+    "timestamp": "2026-10-05T11:04:39.974403",
+    "fraud_probability": 0.98760978338212,
+    "transaction": {
+      "step": 47,
+      "amount": 791.45,
+      "customer": "C644541754",
+      "merchant": "M1741626453",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c5c6c2a9-5395-40bd-bb24-8f994ec62e6d",
+    "timestamp": "2026-10-05T11:05:19.217718",
+    "fraud_probability": 0.9485575339749337,
+    "transaction": {
+      "step": 80,
+      "amount": 494.31,
+      "customer": "C644541754",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "9608b69c-e965-43eb-91a3-6f8f83a94b8f",
+    "timestamp": "2026-10-05T11:05:26.255543",
+    "fraud_probability": 0.9272005514684283,
+    "transaction": {
+      "step": 86,
+      "amount": 713.89,
+      "customer": "C915430510",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "1d6fcefc-d155-4ddf-ad32-b298054beaba",
+    "timestamp": "2026-10-05T11:05:34.103868",
+    "fraud_probability": 0.6815293612346592,
+    "transaction": {
+      "step": 91,
+      "amount": 371.88,
+      "customer": "C181111540",
+      "merchant": "M349281107",
+      "category": "es_fashion",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "9e38eac6-55cb-4c09-83b8-6ccf617245c9",
+    "timestamp": "2026-10-05T11:05:50.681367",
+    "fraud_probability": 0.7404798814635238,
+    "transaction": {
+      "step": 101,
+      "amount": 445.8,
+      "customer": "C74457300",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2b623709-a301-44cc-9162-cab4e0e10fbf",
+    "timestamp": "2026-10-05T11:05:52.288152",
+    "fraud_probability": 0.6264415808930193,
+    "transaction": {
+      "step": 102,
+      "amount": 313.62,
+      "customer": "C991774315",
+      "merchant": "M1600850729",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "50f91109-7f19-46cc-b65b-6572dc7d82ab",
+    "timestamp": "2026-10-05T11:06:05.799791",
+    "fraud_probability": 0.8032161486251721,
+    "transaction": {
+      "step": 111,
+      "amount": 413.75,
+      "customer": "C1453715655",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "10048e1a-a6a5-4c9b-a210-1c6325d182fa",
+    "timestamp": "2026-10-05T11:06:10.648433",
+    "fraud_probability": 0.9257694161324532,
+    "transaction": {
+      "step": 115,
+      "amount": 450.75,
+      "customer": "C1931900243",
+      "merchant": "M1913465890",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "3fe8b2dc-4bef-422e-91dd-2c55ebc451fa",
+    "timestamp": "2026-10-05T11:06:18.789812",
+    "fraud_probability": 0.9443296519260813,
+    "transaction": {
+      "step": 120,
+      "amount": 474.97,
+      "customer": "C1158029630",
+      "merchant": "M1888755466",
+      "category": "es_otherservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "12d187fd-78dc-42a7-9845-e67021e4a2bd",
+    "timestamp": "2026-10-05T11:06:18.981357",
+    "fraud_probability": 0.9646300463435921,
+    "transaction": {
+      "step": 120,
+      "amount": 628.85,
+      "customer": "C1027777422",
+      "merchant": "M45060432",
+      "category": "es_hotelservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "eeed0bf5-9f15-43fc-847b-3ca24802041f",
+    "timestamp": "2026-10-05T11:06:22.141127",
+    "fraud_probability": 0.8828918973303829,
+    "transaction": {
+      "step": 122,
+      "amount": 295.45,
+      "customer": "C1931900243",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b18d283e-9523-4ec3-9f22-985b7f63d177",
+    "timestamp": "2026-10-05T11:06:27.981789",
+    "fraud_probability": 0.9603668873195886,
+    "transaction": {
+      "step": 126,
+      "amount": 382.85,
+      "customer": "C1656381290",
+      "merchant": "M1888755466",
+      "category": "es_otherservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f1961bcb-4bf3-4d39-9dc1-3ba032dc7d45",
+    "timestamp": "2026-10-05T11:06:29.642993",
+    "fraud_probability": 0.9301433255305903,
+    "transaction": {
+      "step": 126,
+      "amount": 578.25,
+      "customer": "C1554849332",
+      "merchant": "M1053599405",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "329538a7-76f8-407c-9c03-f7080f2d62d6",
+    "timestamp": "2026-10-05T11:06:31.564987",
+    "fraud_probability": 0.8142674845273465,
+    "transaction": {
+      "step": 127,
+      "amount": 428.68,
+      "customer": "C1906711479",
+      "merchant": "M1053599405",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "8ffffbe4-b157-4a62-9a88-963a29261d97",
+    "timestamp": "2026-10-05T11:06:31.665295",
+    "fraud_probability": 0.9505877884875101,
+    "transaction": {
+      "step": 127,
+      "amount": 478.22,
+      "customer": "C1906711479",
+      "merchant": "M1913465890",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "fec5d9a1-4d80-4349-95e0-59dc09ae5ebd",
+    "timestamp": "2026-10-05T11:06:32.512611",
+    "fraud_probability": 0.7730388773833005,
+    "transaction": {
+      "step": 128,
+      "amount": 370.85,
+      "customer": "C181111540",
+      "merchant": "M45060432",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c17ac9b5-6f26-42c4-910b-971b1330f13c",
+    "timestamp": "2026-10-05T11:06:46.189370",
+    "fraud_probability": 0.9730389114336233,
+    "transaction": {
+      "step": 136,
+      "amount": 915.8,
+      "customer": "C915430510",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2bbcc54b-0604-4eee-bd86-4d683445c371",
+    "timestamp": "2026-10-05T11:06:50.275036",
+    "fraud_probability": 0.9534888637798439,
+    "transaction": {
+      "step": 138,
+      "amount": 1205.88,
+      "customer": "C1931900243",
+      "merchant": "M1198415165",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "83fee3e9-2533-485a-abd7-1f7111f5d1ac",
+    "timestamp": "2026-10-05T11:06:50.851986",
+    "fraud_probability": 0.9798573727594748,
+    "transaction": {
+      "step": 10,
+      "amount": 950.0,
+      "customer": "C123",
+      "merchant": "M456",
+      "category": "es_food",
+      "zipcodeOri": null,
+      "zipMerchant": null,
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "afcddd81-c07a-42fe-a90f-92f9b8d5a96e",
+    "timestamp": "2026-10-05T11:06:50.942105",
+    "fraud_probability": 0.7016476866859572,
+    "transaction": {
+      "step": 138,
+      "amount": 285.2,
+      "customer": "C1453715655",
+      "merchant": "M209847108",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "fc6ae0dc-7673-4629-8c5d-ffb5b8ea2d31",
+    "timestamp": "2026-10-05T11:06:52.169770",
+    "fraud_probability": 0.6068196351783981,
+    "transaction": {
+      "step": 139,
+      "amount": 168.72,
+      "customer": "C1931900243",
+      "merchant": "M1946091778",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "759bc937-5244-40be-8a76-bd6ef8d2700e",
+    "timestamp": "2026-10-05T11:07:03.242093",
+    "fraud_probability": 0.942947028432759,
+    "transaction": {
+      "step": 146,
+      "amount": 1343.9,
+      "customer": "C1214582637",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c1d55a8f-a227-4d9f-84b0-39542b200731",
+    "timestamp": "2026-10-05T11:07:03.345848",
+    "fraud_probability": 0.9152742207021701,
+    "transaction": {
+      "step": 146,
+      "amount": 571.6,
+      "customer": "C1158029630",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "db8e17ef-76a2-4e60-b5bf-57e8a12750ed",
+    "timestamp": "2026-10-05T11:07:06.599407",
+    "fraud_probability": 0.8171723586545214,
+    "transaction": {
+      "step": 149,
+      "amount": 386.1,
+      "customer": "C1027777422",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b7187666-986a-4220-89f8-b1e554ab6fc4",
+    "timestamp": "2026-10-05T11:07:13.736586",
+    "fraud_probability": 0.9314652605902423,
+    "transaction": {
+      "step": 153,
+      "amount": 360.72,
+      "customer": "C1214279601",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "0ec7050f-5b21-4675-9fb4-657c91bafb8f",
+    "timestamp": "2026-10-05T11:07:17.998102",
+    "fraud_probability": 0.7986691990838081,
+    "transaction": {
+      "step": 156,
+      "amount": 343.0,
+      "customer": "C644541754",
+      "merchant": "M692898500",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "73712029-c567-403d-bbc8-65e1b6f27f12",
+    "timestamp": "2026-10-05T11:07:18.115219",
+    "fraud_probability": 0.8843293144143152,
+    "transaction": {
+      "step": 156,
+      "amount": 545.38,
+      "customer": "C644541754",
+      "merchant": "M50039827",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "96fdb6f5-c5ef-4285-b067-ce0588686f9a",
+    "timestamp": "2026-10-05T11:07:18.783441",
+    "fraud_probability": 0.8554375487709608,
+    "transaction": {
+      "step": 156,
+      "amount": 408.22,
+      "customer": "C1806422891",
+      "merchant": "M1053599405",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "7a9c5b11-a285-4f5f-9206-cf2109c72db0",
+    "timestamp": "2026-10-05T11:07:19.132794",
+    "fraud_probability": 0.6873721995397698,
+    "transaction": {
+      "step": 157,
+      "amount": 305.58,
+      "customer": "C1214279601",
+      "merchant": "M349281107",
+      "category": "es_fashion",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b9ec2a0f-f241-4e36-b736-3a81b6e3e91d",
+    "timestamp": "2026-10-05T11:07:19.921986",
+    "fraud_probability": 0.9812332727291343,
+    "transaction": {
+      "step": 157,
+      "amount": 4903.97,
+      "customer": "C915430510",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f41e01fc-9491-4849-9f57-daf47f32d6af",
+    "timestamp": "2026-10-05T11:07:24.321312",
+    "fraud_probability": 0.9299304783409891,
+    "transaction": {
+      "step": 160,
+      "amount": 444.8,
+      "customer": "C644541754",
+      "merchant": "M692898500",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "86e4bb33-79ef-41d6-9ec0-b75d5a60dd7c",
+    "timestamp": "2026-10-05T11:07:24.426051",
+    "fraud_probability": 0.8375323643791223,
+    "transaction": {
+      "step": 160,
+      "amount": 311.58,
+      "customer": "C644541754",
+      "merchant": "M50039827",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "50b82b72-f564-4fff-9d57-0cbe583535ec",
+    "timestamp": "2026-10-05T11:07:26.328965",
+    "fraud_probability": 0.7330867584641267,
+    "transaction": {
+      "step": 161,
+      "amount": 257.42,
+      "customer": "C1906711479",
+      "merchant": "M1946091778",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "0bd8c14c-8e5b-497b-b873-55267ac1708a",
+    "timestamp": "2026-10-05T11:07:31.028104",
+    "fraud_probability": 0.7705637603363565,
+    "transaction": {
+      "step": 165,
+      "amount": 328.98,
+      "customer": "C1656381290",
+      "merchant": "M1053599405",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b70a3d80-0871-41a3-b6df-028e2f7e3c52",
+    "timestamp": "2026-10-05T11:07:31.474133",
+    "fraud_probability": 0.9857487548373751,
+    "transaction": {
+      "step": 165,
+      "amount": 876.85,
+      "customer": "C495473039",
+      "merchant": "M1649169323",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "6b02bbfc-ca34-446e-a07f-51d2140d7f26",
+    "timestamp": "2026-10-05T11:07:36.317780",
+    "fraud_probability": 0.9724090326553574,
+    "transaction": {
+      "step": 168,
+      "amount": 1470.15,
+      "customer": "C495473039",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "843e0784-a65b-4c03-a436-f8e34e3e3b81",
+    "timestamp": "2026-10-05T11:07:37.634013",
+    "fraud_probability": 0.9812331473309175,
+    "transaction": {
+      "step": 169,
+      "amount": 707.82,
+      "customer": "C644541754",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "cd1c75bc-f854-44a7-a5c5-3e67d16bf717",
+    "timestamp": "2026-10-05T11:07:41.863547",
+    "fraud_probability": 0.7749098418129242,
+    "transaction": {
+      "step": 171,
+      "amount": 369.55,
+      "customer": "C1806422891",
+      "merchant": "M349281107",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "52eeba00-1cf4-4889-9b7c-cf15d6bb3bff",
+    "timestamp": "2026-10-05T11:07:42.807227",
+    "fraud_probability": 0.8461269286946361,
+    "transaction": {
+      "step": 172,
+      "amount": 394.3,
+      "customer": "C1158029630",
+      "merchant": "M1842530320",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "46f94d31-d55c-4169-85d6-b7c7e052effa",
+    "timestamp": "2026-10-05T11:07:45.818515",
+    "fraud_probability": 0.6089395314559459,
+    "transaction": {
+      "step": 174,
+      "amount": 249.18,
+      "customer": "C1453715655",
+      "merchant": "M209847108",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "724f28d0-a6de-403f-b19f-3fd4eba072e8",
+    "timestamp": "2026-10-05T11:07:47.179269",
+    "fraud_probability": 0.7496895431182251,
+    "transaction": {
+      "step": 174,
+      "amount": 264.05,
+      "customer": "C1931900243",
+      "merchant": "M85975013",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c2b69142-ad57-405e-9011-1e01ec7908c0",
+    "timestamp": "2026-10-05T11:07:47.427556",
+    "fraud_probability": 0.8348390560889123,
+    "transaction": {
+      "step": 175,
+      "amount": 408.95,
+      "customer": "C1656381290",
+      "merchant": "M1053599405",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f260881d-0f02-4462-bb06-d32c399fdaab",
+    "timestamp": "2026-10-05T11:07:47.528973",
+    "fraud_probability": 0.9318858502258343,
+    "transaction": {
+      "step": 175,
+      "amount": 577.58,
+      "customer": "C1656381290",
+      "merchant": "M1913465890",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 1
+    },
+    "processed": false
+  },
+  {
+    "request_id": "50884aa3-f8d8-473b-8adf-8844c6f8383b",
+    "timestamp": "2026-10-05T11:07:54.086383",
+    "fraud_probability": 0.723418224642533,
+    "transaction": {
+      "step": 179,
+      "amount": 389.42,
+      "customer": "C1158029630",
+      "merchant": "M1913465890",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "983c794f-29b5-4ff8-bfce-a67f395bc2c5",
+    "timestamp": "2026-10-06T08:08:57.389177",
+    "fraud_probability": 0.7772167365395336,
+    "transaction": {
+      "step": 4,
+      "amount": 2144.86,
+      "customer": "C2110568911",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "e2bf0283-6665-41f6-acae-4b0e74649a87",
+    "timestamp": "2026-10-06T08:09:02.707097",
+    "fraud_probability": 0.7522067592751428,
+    "transaction": {
+      "step": 9,
+      "amount": 270.6,
+      "customer": "C1503009287",
+      "merchant": "M1888755466",
+      "category": "es_otherservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "40b5db57-3719-4d66-ae8f-0b0eeb2e2880",
+    "timestamp": "2026-10-06T08:09:14.332541",
+    "fraud_probability": 0.9411922232965148,
+    "transaction": {
+      "step": 17,
+      "amount": 4729.74,
+      "customer": "C1503009287",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c51316bf-b3fa-4caa-bc9f-03e42d22940a",
+    "timestamp": "2026-10-06T08:09:20.629070",
+    "fraud_probability": 0.9352743218927061,
+    "transaction": {
+      "step": 22,
+      "amount": 597.47,
+      "customer": "C1655037147",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "714e9910-2391-4f3f-b71a-1d8cb91b51a6",
+    "timestamp": "2026-10-06T08:09:43.647724",
+    "fraud_probability": 0.9515865126263481,
+    "transaction": {
+      "step": 41,
+      "amount": 607.32,
+      "customer": "C390271010",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "91cba162-0fa8-4223-87c6-176d7633302a",
+    "timestamp": "2026-10-06T08:10:15.304208",
+    "fraud_probability": 0.9229676668707811,
+    "transaction": {
+      "step": 69,
+      "amount": 477.12,
+      "customer": "C1655037147",
+      "merchant": "M1535107174",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "0818c6b5-d83c-40c9-b1db-4e02bb51a0d1",
+    "timestamp": "2026-10-06T08:10:40.532483",
+    "fraud_probability": 0.9838370199827591,
+    "transaction": {
+      "step": 88,
+      "amount": 599.72,
+      "customer": "C390271010",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "1040d5ef-8978-4856-b7e5-e31ad2780734",
+    "timestamp": "2026-10-06T08:10:52.607967",
+    "fraud_probability": 0.6063230500848211,
+    "transaction": {
+      "step": 97,
+      "amount": 252.51,
+      "customer": "C1839662768",
+      "merchant": "M1535107174",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ae5a7e5d-bb57-4ecb-87f9-293791d96d39",
+    "timestamp": "2026-10-06T08:10:54.602342",
+    "fraud_probability": 0.7126711696825239,
+    "transaction": {
+      "step": 99,
+      "amount": 427.95,
+      "customer": "C1129111658",
+      "merchant": "M923029380",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "aa1e6587-b5da-4c4e-8a7e-4e54e64d5e5c",
+    "timestamp": "2026-10-06T08:11:14.100116",
+    "fraud_probability": 0.888251198769238,
+    "transaction": {
+      "step": 113,
+      "amount": 538.5,
+      "customer": "C1503009287",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2d59c829-bfae-4113-8442-f8f6cfaa7d09",
+    "timestamp": "2026-10-06T08:11:15.302035",
+    "fraud_probability": 0.7466880952667083,
+    "transaction": {
+      "step": 114,
+      "amount": 324.55,
+      "customer": "C1839662768",
+      "merchant": "M209847108",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "9a864d16-e662-4645-8911-bf7d2f0cf55e",
+    "timestamp": "2026-10-06T08:11:32.735892",
+    "fraud_probability": 0.9822144164522393,
+    "transaction": {
+      "step": 126,
+      "amount": 729.29,
+      "customer": "C390271010",
+      "merchant": "M50039827",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f4017a03-ba83-4302-acc3-bd7ea6d44848",
+    "timestamp": "2026-10-06T08:11:54.689510",
+    "fraud_probability": 0.9046459111301332,
+    "transaction": {
+      "step": 142,
+      "amount": 388.42,
+      "customer": "C232517457",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "7c9a489b-706b-4740-ad8b-d40c3a4c2d34",
+    "timestamp": "2026-10-06T08:12:25.536871",
+    "fraud_probability": 0.8906638821486494,
+    "transaction": {
+      "step": 162,
+      "amount": 249.01,
+      "customer": "C390271010",
+      "merchant": "M3697346",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "7aca8831-1d3e-4134-ac34-fc5a8f945b02",
+    "timestamp": "2026-10-06T08:12:32.069688",
+    "fraud_probability": 0.770479042492203,
+    "transaction": {
+      "step": 167,
+      "amount": 327.48,
+      "customer": "C2051145244",
+      "merchant": "M1198415165",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "e1f8a80e-c0f6-4f2a-8937-c3b83f49b3f5",
+    "timestamp": "2026-10-06T09:21:44.347690",
+    "fraud_probability": 0.6283039084389243,
+    "transaction": {
+      "step": 19,
+      "amount": 1381.39,
+      "customer": "C1022713215",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "40e2ce22-fd29-4b51-a3d4-bc5ba8eb1ecd",
+    "timestamp": "2026-10-06T09:21:50.440203",
+    "fraud_probability": 0.9749043664848506,
+    "transaction": {
+      "step": 25,
+      "amount": 376.82,
+      "customer": "C903333805",
+      "merchant": "M1741626453",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "b3a07364-85e4-4cbf-836f-a13587bbc3f5",
+    "timestamp": "2026-10-06T09:21:51.418565",
+    "fraud_probability": 0.9295466656948365,
+    "transaction": {
+      "step": 26,
+      "amount": 510.96,
+      "customer": "C903333805",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "997f8a86-b5cb-44ec-a26a-d9f616cab483",
+    "timestamp": "2026-10-06T09:21:58.204446",
+    "fraud_probability": 0.9223565234205989,
+    "transaction": {
+      "step": 32,
+      "amount": 289.19,
+      "customer": "C1022713215",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "88839ccf-feb6-42d8-ae03-013b32076283",
+    "timestamp": "2026-10-06T09:22:12.984731",
+    "fraud_probability": 0.778967226236703,
+    "transaction": {
+      "step": 47,
+      "amount": 193.92,
+      "customer": "C903333805",
+      "merchant": "M1888755466",
+      "category": "es_otherservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "00dedf91-aaaa-43ca-8a8b-61b896291f79",
+    "timestamp": "2026-10-06T09:22:15.481715",
+    "fraud_probability": 0.9279859014085635,
+    "transaction": {
+      "step": 49,
+      "amount": 594.68,
+      "customer": "C895561340",
+      "merchant": "M2011752106",
+      "category": "es_hotelservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "644e30d8-9637-4edd-9c41-49aaee96bb23",
+    "timestamp": "2026-10-06T09:22:22.470759",
+    "fraud_probability": 0.9268219965242546,
+    "transaction": {
+      "step": 57,
+      "amount": 410.63,
+      "customer": "C758849918",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a9105671-23ab-4238-90aa-67a385afd501",
+    "timestamp": "2026-10-06T09:22:35.702211",
+    "fraud_probability": 0.6451740601666647,
+    "transaction": {
+      "step": 69,
+      "amount": 133.97,
+      "customer": "C903333805",
+      "merchant": "M1741626453",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "8e53bbc3-4709-4d03-bdb1-e537d2497cf8",
+    "timestamp": "2026-10-06T09:22:42.124084",
+    "fraud_probability": 0.747824471709182,
+    "transaction": {
+      "step": 76,
+      "amount": 333.93,
+      "customer": "C758849918",
+      "merchant": "M857378720",
+      "category": "es_hotelservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "73ccfbd3-22a6-4ab4-a6cf-9621598b4881",
+    "timestamp": "2026-10-06T09:23:20.623433",
+    "fraud_probability": 0.9472087832909026,
+    "transaction": {
+      "step": 105,
+      "amount": 424.32,
+      "customer": "C903333805",
+      "merchant": "M3697346",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "83464fca-8355-4371-824b-ebaac7bd5ebc",
+    "timestamp": "2026-10-06T09:23:27.776507",
+    "fraud_probability": 0.7552736146705685,
+    "transaction": {
+      "step": 110,
+      "amount": 1732.1,
+      "customer": "C1349086787",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "9750044b-270f-4e93-99c8-7e634448e745",
+    "timestamp": "2026-10-06T09:23:35.683721",
+    "fraud_probability": 0.9736274797384248,
+    "transaction": {
+      "step": 116,
+      "amount": 632.85,
+      "customer": "C60026962",
+      "merchant": "M1649169323",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "fc67ee3a-f13c-4157-b9bd-d10c457c4c7f",
+    "timestamp": "2026-10-06T09:23:36.573050",
+    "fraud_probability": 0.9355680764291532,
+    "transaction": {
+      "step": 117,
+      "amount": 783.21,
+      "customer": "C1349086787",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "659e959a-8c4a-4a27-bf30-5cc972671233",
+    "timestamp": "2026-10-06T09:23:45.460182",
+    "fraud_probability": 0.9586537550579262,
+    "transaction": {
+      "step": 124,
+      "amount": 607.79,
+      "customer": "C60026962",
+      "merchant": "M209847108",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "cbbfff85-d777-4861-b96a-cccc8216b3d6",
+    "timestamp": "2026-10-06T09:23:53.596869",
+    "fraud_probability": 0.9254971001440869,
+    "transaction": {
+      "step": 130,
+      "amount": 1948.4,
+      "customer": "C1349086787",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a8b64905-d4e0-43d0-add9-e8e0985cf675",
+    "timestamp": "2026-10-06T09:24:16.284630",
+    "fraud_probability": 0.9494473258558513,
+    "transaction": {
+      "step": 142,
+      "amount": 576.76,
+      "customer": "C60026962",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "aa4a2f2b-d06a-4fea-b3f9-aafb0a0fb68d",
+    "timestamp": "2026-10-06T09:24:32.172248",
+    "fraud_probability": 0.9730158510115119,
+    "transaction": {
+      "step": 153,
+      "amount": 442.35,
+      "customer": "C60026962",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ed334ffe-de23-4edb-a711-e30de71a9d81",
+    "timestamp": "2026-10-06T09:24:36.825540",
+    "fraud_probability": 0.9233597959730588,
+    "transaction": {
+      "step": 157,
+      "amount": 260.33,
+      "customer": "C60026962",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a4b1d7b8-53c9-4f49-9dff-a5a46caef310",
+    "timestamp": "2026-10-06T09:24:39.642625",
+    "fraud_probability": 0.9181807403987023,
+    "transaction": {
+      "step": 159,
+      "amount": 441.73,
+      "customer": "C1349086787",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "67aca3c4-05e3-4ff6-b609-e17e0d945609",
+    "timestamp": "2026-10-06T09:24:50.469899",
+    "fraud_probability": 0.9413104891033263,
+    "transaction": {
+      "step": 168,
+      "amount": 337.62,
+      "customer": "C443009341",
+      "merchant": "M1888755466",
+      "category": "es_otherservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c95c67b9-f653-49b9-95f7-a7a7774f5565",
+    "timestamp": "2026-10-06T09:24:53.018819",
+    "fraud_probability": 0.9308941827720709,
+    "transaction": {
+      "step": 169,
+      "amount": 408.36,
+      "customer": "C758849918",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "514ce1f0-b1b7-43b5-a199-dd9773a7f624",
+    "timestamp": "2026-10-06T16:51:24.543832",
+    "fraud_probability": 0.9979946824089037,
+    "transaction": {
+      "step": 11,
+      "amount": 421.35,
+      "customer": "C822948524",
+      "merchant": "M3697346",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "3c82f55d-3c33-4064-aa27-bafb1a2c9def",
+    "timestamp": "2026-10-06T16:51:41.919528",
+    "fraud_probability": 0.9335016869602203,
+    "transaction": {
+      "step": 24,
+      "amount": 894.65,
+      "customer": "C1359606474",
+      "merchant": "M923029380",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "070914fe-c195-45be-9168-37dcddc09bd2",
+    "timestamp": "2026-10-06T16:51:58.703390",
+    "fraud_probability": 0.8756116838688474,
+    "transaction": {
+      "step": 38,
+      "amount": 2413.18,
+      "customer": "C822948524",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2b9b7fe6-6f8a-4533-9727-5c7db61e2a4f",
+    "timestamp": "2026-10-06T16:52:05.919187",
+    "fraud_probability": 0.9121808114961084,
+    "transaction": {
+      "step": 44,
+      "amount": 1083.14,
+      "customer": "C858160484",
+      "merchant": "M2122776122",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 0
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ea85ef48-0e99-4080-a694-d7d2aa81f2b0",
+    "timestamp": "2026-10-06T16:52:15.161479",
+    "fraud_probability": 0.8948629605546704,
+    "transaction": {
+      "step": 53,
+      "amount": 229.38,
+      "customer": "C822948524",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "3db23e11-6fe5-455c-9ffa-71d07ee554fe",
+    "timestamp": "2026-10-06T16:52:28.807687",
+    "fraud_probability": 0.9598262422280563,
+    "transaction": {
+      "step": 64,
+      "amount": 713.28,
+      "customer": "C822948524",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "5f519c64-b003-4266-bfbf-5f775d39367c",
+    "timestamp": "2026-10-06T16:52:30.117363",
+    "fraud_probability": 0.9490828782367222,
+    "transaction": {
+      "step": 65,
+      "amount": 428.1,
+      "customer": "C859741683",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ca5b2670-e471-4c91-8579-c941e67dfd44",
+    "timestamp": "2026-10-06T16:52:43.907121",
+    "fraud_probability": 0.9847114943386158,
+    "transaction": {
+      "step": 76,
+      "amount": 650.38,
+      "customer": "C1595099029",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "10af8598-9558-4cce-b1cd-1f50cd757e07",
+    "timestamp": "2026-10-06T16:52:51.739833",
+    "fraud_probability": 0.9298907614399614,
+    "transaction": {
+      "step": 82,
+      "amount": 499.45,
+      "customer": "C822948524",
+      "merchant": "M50039827",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "069920af-e8bf-490f-bb1f-b7a6399ea34c",
+    "timestamp": "2026-10-06T16:52:56.842311",
+    "fraud_probability": 0.8893182879504442,
+    "transaction": {
+      "step": 87,
+      "amount": 386.67,
+      "customer": "C324498528",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "70e65f7a-8125-475c-87b6-017004b5af38",
+    "timestamp": "2026-10-06T16:53:04.880832",
+    "fraud_probability": 0.9819710234465892,
+    "transaction": {
+      "step": 93,
+      "amount": 825.89,
+      "customer": "C822948524",
+      "merchant": "M1873032707",
+      "category": "es_hotelservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a51021a0-c237-4bf2-9045-6e9b8dfc687c",
+    "timestamp": "2026-10-06T16:53:27.770685",
+    "fraud_probability": 0.9698911289243677,
+    "transaction": {
+      "step": 110,
+      "amount": 4613.5,
+      "customer": "C822948524",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c2df6624-dbb5-4086-810d-b09aec4fce30",
+    "timestamp": "2026-10-06T17:15:59.909419",
+    "fraud_probability": 0.9702768103501493,
+    "transaction": {
+      "step": 1,
+      "amount": 933.69,
+      "customer": "C436675602",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "444b8c91-7ef1-40f8-a6bf-9e711b1c9927",
+    "timestamp": "2026-10-06T17:16:40.373463",
+    "fraud_probability": 0.7145987975104516,
+    "transaction": {
+      "step": 44,
+      "amount": 313.02,
+      "customer": "C1394467199",
+      "merchant": "M1888755466",
+      "category": "es_otherservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "e7111792-c14a-494d-aba5-a0850a489b4c",
+    "timestamp": "2026-10-06T17:16:51.607306",
+    "fraud_probability": 0.9601701425198276,
+    "transaction": {
+      "step": 52,
+      "amount": 655.06,
+      "customer": "C228319796",
+      "merchant": "M1649169323",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "001bac91-1dbe-40aa-8f23-fd8194e86e6c",
+    "timestamp": "2026-10-06T17:17:00.144580",
+    "fraud_probability": 0.9462203548314598,
+    "transaction": {
+      "step": 59,
+      "amount": 542.44,
+      "customer": "C228319796",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2dfb5ead-bf3b-480c-adf3-c5c22948d3c6",
+    "timestamp": "2026-10-06T17:17:07.136131",
+    "fraud_probability": 0.9408589652799221,
+    "transaction": {
+      "step": 65,
+      "amount": 504.09,
+      "customer": "C1564693206",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "d850cd9b-78b5-474a-98d4-066e071f3029",
+    "timestamp": "2026-10-06T17:17:28.080978",
+    "fraud_probability": 0.912627061489661,
+    "transaction": {
+      "step": 82,
+      "amount": 296.61,
+      "customer": "C228319796",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "affe2c93-c7cc-41e6-82a6-38ff06ab2f04",
+    "timestamp": "2026-10-06T17:17:33.351964",
+    "fraud_probability": 0.939659705655972,
+    "transaction": {
+      "step": 86,
+      "amount": 409.15,
+      "customer": "C228319796",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "eee3e465-35e7-4330-a1bd-d21bfd2f5c29",
+    "timestamp": "2026-10-06T17:17:52.167991",
+    "fraud_probability": 0.9651719048091993,
+    "transaction": {
+      "step": 102,
+      "amount": 413.81,
+      "customer": "C1394467199",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "6ad4c02a-00ea-4321-905e-96f7597572e8",
+    "timestamp": "2026-10-06T17:18:14.633520",
+    "fraud_probability": 0.9480769700240346,
+    "transaction": {
+      "step": 120,
+      "amount": 344.16,
+      "customer": "C1394467199",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "25faa9b4-da9d-4c2d-8c92-ce3995446267",
+    "timestamp": "2026-10-06T17:18:16.593488",
+    "fraud_probability": 0.9645308935948768,
+    "transaction": {
+      "step": 122,
+      "amount": 470.3,
+      "customer": "C2060778761",
+      "merchant": "M1888755466",
+      "category": "es_otherservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 5
+    },
+    "processed": false
+  },
+  {
+    "request_id": "e9dac449-191c-4959-a23c-736ce0960049",
+    "timestamp": "2026-10-06T17:18:22.168442",
+    "fraud_probability": 0.9681361734174249,
+    "transaction": {
+      "step": 126,
+      "amount": 603.59,
+      "customer": "C1734487337",
+      "merchant": "M50039827",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "21e5365b-edef-4f3e-93fd-a0586247e688",
+    "timestamp": "2026-10-06T17:18:29.994229",
+    "fraud_probability": 0.9178595217574016,
+    "transaction": {
+      "step": 133,
+      "amount": 462.78,
+      "customer": "C1564693206",
+      "merchant": "M923029380",
+      "category": "es_home",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "55461071-6e4e-42cb-a479-8c37020070f4",
+    "timestamp": "2026-10-06T17:18:35.789491",
+    "fraud_probability": 0.9799170382648932,
+    "transaction": {
+      "step": 138,
+      "amount": 741.99,
+      "customer": "C1394467199",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ec9268e0-b8bb-4257-9cb8-81e9856b8c1f",
+    "timestamp": "2026-10-06T17:18:41.944646",
+    "fraud_probability": 0.9742446536906298,
+    "transaction": {
+      "step": 143,
+      "amount": 673.91,
+      "customer": "C1686035763",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "6a475d8d-58fa-4b38-8767-8cb832de49f0",
+    "timestamp": "2026-10-06T17:18:42.633938",
+    "fraud_probability": 0.9858162487984343,
+    "transaction": {
+      "step": 143,
+      "amount": 3281.18,
+      "customer": "C228319796",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "67735aeb-5fc7-4eb5-b114-7ac9802f98e2",
+    "timestamp": "2026-10-06T17:18:57.583551",
+    "fraud_probability": 0.7573888770203194,
+    "transaction": {
+      "step": 154,
+      "amount": 333.03,
+      "customer": "C1686035763",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "cb77769d-bbae-4c9a-bb2e-565f4f713242",
+    "timestamp": "2026-10-06T17:18:58.173352",
+    "fraud_probability": 0.6408729447289389,
+    "transaction": {
+      "step": 154,
+      "amount": 313.66,
+      "customer": "C1686035763",
+      "merchant": "M692898500",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "60f72e44-bb62-4201-83f7-8bd753c2224e",
+    "timestamp": "2026-10-06T17:19:17.705932",
+    "fraud_probability": 0.907342213430311,
+    "transaction": {
+      "step": 167,
+      "amount": 3747.72,
+      "customer": "C1686035763",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "d49ca5d8-b8ca-4222-b1cf-ce8d6c4a402d",
+    "timestamp": "2026-10-06T17:19:27.416599",
+    "fraud_probability": 0.9577521889471354,
+    "transaction": {
+      "step": 175,
+      "amount": 256.99,
+      "customer": "C1686035763",
+      "merchant": "M3697346",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "528b7e5b-09f7-405c-83ac-4ef824a40653",
+    "timestamp": "2026-10-06T17:19:31.160067",
+    "fraud_probability": 0.9877808437826188,
+    "transaction": {
+      "step": 178,
+      "amount": 1764.62,
+      "customer": "C1686035763",
+      "merchant": "M732195782",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "23a665e2-fb29-4f85-9fb6-60a194c5f54e",
+    "timestamp": "2026-10-07T19:56:10.692901",
+    "fraud_probability": 0.9096836119235343,
+    "transaction": {
+      "step": 63,
+      "amount": 1941.05,
+      "customer": "C1336232196",
+      "merchant": "M495352832",
+      "category": "es_travel",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "7f8dea5d-1b01-4201-aea0-785768e4c9f8",
+    "timestamp": "2026-10-07T19:56:33.159591",
+    "fraud_probability": 0.9116428621916214,
+    "transaction": {
+      "step": 115,
+      "amount": 541.79,
+      "customer": "C802146030",
+      "merchant": "M1535107174",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a7e9f418-5500-4913-a57d-2909370f5c80",
+    "timestamp": "2026-12-21T17:06:19.809449",
+    "fraud_probability": 0.9887512788496321,
+    "transaction": {
+      "step": 10,
+      "amount": 950.0,
+      "customer": "C123",
+      "merchant": "M456",
+      "category": "electronics",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a231640e-4c1b-4f61-a8a2-78d3945829bf",
+    "timestamp": "2026-12-21T17:14:15.732100",
+    "fraud_probability": 0.7922831316966484,
+    "transaction": {
+      "step": 41,
+      "amount": 296.36,
+      "customer": "C1305161735",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "5267ce18-d531-4beb-9d3a-f08b2b02941f",
+    "timestamp": "2026-12-21T17:14:17.189099",
+    "fraud_probability": 0.8856627309075324,
+    "transaction": {
+      "step": 42,
+      "amount": 320.04,
+      "customer": "C1305161735",
+      "merchant": "M1294758098",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f6c9e8c1-5369-4cd5-b348-84d85ca3f2b1",
+    "timestamp": "2026-12-21T17:14:20.229100",
+    "fraud_probability": 0.977609119057061,
+    "transaction": {
+      "step": 44,
+      "amount": 469.24,
+      "customer": "C1305161735",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "7e61dd82-06e1-4901-808a-c7bcf9aebc6b",
+    "timestamp": "2026-12-21T17:14:39.715097",
+    "fraud_probability": 0.9415763649574839,
+    "transaction": {
+      "step": 56,
+      "amount": 904.51,
+      "customer": "C395414939",
+      "merchant": "M692898500",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "daf6b4d6-5d1e-45ab-9086-404bbb6f5034",
+    "timestamp": "2026-12-21T17:15:17.537097",
+    "fraud_probability": 0.7963700870135326,
+    "transaction": {
+      "step": 76,
+      "amount": 460.71,
+      "customer": "C1305161735",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "6c0cd743-a0ec-4f07-ad19-d0dc5f6d22c7",
+    "timestamp": "2026-12-21T17:15:47.561097",
+    "fraud_probability": 0.9237553764887777,
+    "transaction": {
+      "step": 90,
+      "amount": 477.86,
+      "customer": "C1305161735",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "a92b9f1c-9cac-4eaf-ac0c-468cea1de152",
+    "timestamp": "2026-12-21T17:16:00.302096",
+    "fraud_probability": 0.6893176023022093,
+    "transaction": {
+      "step": 97,
+      "amount": 252.51,
+      "customer": "C1839662768",
+      "merchant": "M1535107174",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "9dfc5df7-4ddf-4f52-afc4-d6057859f2ef",
+    "timestamp": "2026-12-21T17:16:17.977100",
+    "fraud_probability": 0.9502001874257302,
+    "transaction": {
+      "step": 107,
+      "amount": 339.12,
+      "customer": "C1305161735",
+      "merchant": "M980657600",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "f69fdb9d-9432-4bf5-96b9-5bf427b57f3e",
+    "timestamp": "2026-12-21T17:16:29.290100",
+    "fraud_probability": 0.9494827099846413,
+    "transaction": {
+      "step": 113,
+      "amount": 757.98,
+      "customer": "C474847450",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 2
+    },
+    "processed": false
+  },
+  {
+    "request_id": "eca696d3-58b7-4ba8-a3fd-e85152b331db",
+    "timestamp": "2026-12-21T17:16:31.500100",
+    "fraud_probability": 0.7859824309820438,
+    "transaction": {
+      "step": 114,
+      "amount": 324.55,
+      "customer": "C1839662768",
+      "merchant": "M209847108",
+      "category": "es_wellnessandbeauty",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "F",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "75b3f7d8-60aa-42a4-a8ba-916631930c82",
+    "timestamp": "2026-12-21T17:17:04.209100",
+    "fraud_probability": 0.8222040504594267,
+    "transaction": {
+      "step": 132,
+      "amount": 252.2,
+      "customer": "C1305161735",
+      "merchant": "M3697346",
+      "category": "es_leisure",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "ba708ba7-4e0f-4521-857e-2ecd1c6a4ef7",
+    "timestamp": "2026-12-21T17:17:05.996100",
+    "fraud_probability": 0.9100361052965497,
+    "transaction": {
+      "step": 133,
+      "amount": 318.68,
+      "customer": "C1276892406",
+      "merchant": "M17379832",
+      "category": "es_sportsandtoys",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 4
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c110c430-53e6-4216-b688-c56b3cfc98e9",
+    "timestamp": "2026-12-21T17:17:15.659099",
+    "fraud_probability": 0.8755866744203396,
+    "transaction": {
+      "step": 138,
+      "amount": 298.33,
+      "customer": "C64314422",
+      "merchant": "M1873032707",
+      "category": "es_hotelservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "c8b21847-6c8e-411d-9794-353e0814da11",
+    "timestamp": "2026-12-21T17:17:20.880098",
+    "fraud_probability": 0.9129767459851889,
+    "transaction": {
+      "step": 141,
+      "amount": 422.21,
+      "customer": "C64314422",
+      "merchant": "M840466850",
+      "category": "es_tech",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 3
+    },
+    "processed": false
+  },
+  {
+    "request_id": "9540d7c2-dab4-4f87-9d7a-496e146fc170",
+    "timestamp": "2026-12-21T17:17:38.236098",
+    "fraud_probability": 0.9352822561876405,
+    "transaction": {
+      "step": 150,
+      "amount": 478.82,
+      "customer": "C1305161735",
+      "merchant": "M2011752106",
+      "category": "es_hotelservices",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  },
+  {
+    "request_id": "2f9522c3-6437-4c94-a892-8212e53e17c0",
+    "timestamp": "2026-12-21T17:17:53.492098",
+    "fraud_probability": 0.8530022655208175,
+    "transaction": {
+      "step": 159,
+      "amount": 345.44,
+      "customer": "C1305161735",
+      "merchant": "M480139044",
+      "category": "es_health",
+      "zipcodeOri": "28007",
+      "zipMerchant": "28007",
+      "gender": "M",
+      "age": 6
+    },
+    "processed": false
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "n_teste": 118929,
+  "limiar": 0.5,
+  "features_treino": {
+    "roc_auc": 0.9960696202292224,
+    "pr_auc": 0.8773750353082382,
+    "precision": 0.9263746505125815,
+    "recall": 0.6902777777777778,
+    "f1": 0.7910863509749304,
+    "fraud_rate_pred": 0.00902218970982687,
+    "fraudes_detectadas": 994
+  },
+  "features_api_v2": {
+    "roc_auc": 0.9828647965625151,
+    "pr_auc": 0.7602413571544251,
+    "precision": 0.7800324675324676,
+    "recall": 0.6673611111111111,
+    "f1": 0.719311377245509,
+    "fraud_rate_pred": 0.010359121828990406,
+    "fraudes_detectadas": 961
+  },
+  "features_de_historico": {
+    "qtd_transacoes": {
+      "treino": 0.04112537732596759,
+      "api": 1.0
+    },
+    "alert_freq": {
+      "treino": 4.204189053973379e-05,
+      "api": 0.0
+    },
+    "alert_valor": {
+      "treino": 0.03457525077987707,
+      "api": 0.0053309117204382445
+    },
+    "valor_relativo_cliente": {
+      "treino": 0.7818374779125119,
+      "api": 0.7086406557260101
+    },
+    "amount_media_5steps": {
+      "treino": 38.276510179743106,
+      "api": 38.24505528508606
+    },
+    "primeira_tx_merchant": {
+      "treino": 0.07868560233416576,
+      "api": 1.0
+    },
+    "num_zipcodes_cliente": {
+      "treino": 0.9935003237225571,
+      "api": 1.0
+    }
+  }
+}

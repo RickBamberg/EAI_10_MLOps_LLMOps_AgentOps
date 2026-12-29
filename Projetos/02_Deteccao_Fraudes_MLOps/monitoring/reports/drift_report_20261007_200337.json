@@ -1,0 +1,190 @@
+{
+  "timestamp": "2026-10-07T20:03:37.006343",
+  "model_version": "v3",
+  "window_days": 1,
+  "data_drift": {
+    "features": {
+      "amount": {
+        "tipo": "continua",
+        "psi": 0.032382741620466324,
+        "ks_statistic": 0.030140000000000056,
+        "ks_pvalue": 0.7476615803422364,
+        "mean_baseline": 38.4266312,
+        "mean_production": 34.78196,
+        "mean_change_pct": 9.484753375934773,
+        "median_baseline": 27.01,
+        "median_production": 26.285,
+        "median_change_pct": 2.684191040355429
+      },
+      "age": {
+        "tipo": "discreta",
+        "psi": 3.376968779526741,
+        "ks_statistic": 0.33442000000000005,
+        "ks_pvalue": 7.363153687764433e-50,
+        "mean_baseline": 3.00354,
+        "mean_production": 2.332,
+        "mean_change_pct": 22.3582838916745,
+        "median_baseline": 3.0,
+        "median_production": 2.0,
+        "median_change_pct": 33.33333333333333
+      },
+      "gender_encoded": {
+        "tipo": "discreta",
+        "psi": 0.07218807314280039,
+        "ks_statistic": 0.12348000000000003,
+        "ks_pvalue": 4.898734179171092e-07,
+        "mean_baseline": 1.45016,
+        "mean_production": 1.328,
+        "mean_change_pct": 8.423898052628665,
+        "median_baseline": 1.0,
+        "median_production": 1.0,
+        "median_change_pct": 0.0
+      },
+      "category_encoded": {
+        "tipo": "discreta",
+        "psi": 0.12539170608698857,
+        "ks_statistic": 0.0582,
+        "ks_pvalue": 0.06719815236842486,
+        "mean_baseline": 11.07374,
+        "mean_production": 11.56,
+        "mean_change_pct": 4.391109056199618,
+        "median_baseline": 12.0,
+        "median_production": 12.0,
+        "median_change_pct": 0.0
+      },
+      "qtd_transacoes": {
+        "tipo": "discreta",
+        "psi": 0.012989289780395588,
+        "ks_statistic": 0.007600000000000051,
+        "ks_pvalue": 0.9999999999999999,
+        "mean_baseline": 0.04088,
+        "mean_production": 0.05,
+        "mean_change_pct": 22.30919765166341,
+        "median_baseline": 0.0,
+        "median_production": 0.0,
+        "median_change_pct": 0.0
+      },
+      "alert_freq": {
+        "tipo": "discreta",
+        "psi": 0.00012875543299872808,
+        "ks_statistic": 2.0000000000020002e-05,
+        "ks_pvalue": 1.0,
+        "mean_baseline": 2e-05,
+        "mean_production": 0.0,
+        "mean_change_pct": 100.0,
+        "median_baseline": 0.0,
+        "median_production": 0.0,
+        "median_change_pct": 0.0
+      },
+      "alert_valor": {
+        "tipo": "discreta",
+        "psi": 0.0035331758510661194,
+        "ks_statistic": 0.009919999999999929,
+        "ks_pvalue": 0.9999999994992234,
+        "mean_baseline": 0.03392,
+        "mean_production": 0.024,
+        "mean_change_pct": 29.24528301886792,
+        "median_baseline": 0.0,
+        "median_production": 0.0,
+        "median_change_pct": 0.0
+      },
+      "valor_relativo_cliente": {
+        "tipo": "continua",
+        "psi": 0.012427065376638168,
+        "ks_statistic": 0.02285999999999999,
+        "ks_pvalue": 0.9529012350242368,
+        "mean_baseline": 537218.6277103446,
+        "mean_production": 141661.12295624864,
+        "mean_change_pct": 73.63063831944619,
+        "median_baseline": 0.7874876225026411,
+        "median_production": 0.7810744497589603,
+        "median_change_pct": 0.8143839420992673
+      },
+      "amount_media_5steps": {
+        "tipo": "continua",
+        "psi": 0.05462235888930418,
+        "ks_statistic": 0.05777999999999994,
+        "ks_pvalue": 0.0705411155656046,
+        "mean_baseline": 38.64623882666667,
+        "mean_production": 34.79369366666667,
+        "mean_change_pct": 9.96874541214517,
+        "median_baseline": 29.427,
+        "median_production": 29.345,
+        "median_change_pct": 0.27865565637000284
+      },
+      "primeira_tx_merchant": {
+        "tipo": "discreta",
+        "psi": 0.006160547719294286,
+        "ks_statistic": 0.019959999999999978,
+        "ks_pvalue": 0.9870063561013881,
+        "mean_baseline": 0.07996,
+        "mean_production": 0.06,
+        "mean_change_pct": 24.962481240620317,
+        "median_baseline": 0.0,
+        "median_production": 0.0,
+        "median_change_pct": 0.0
+      },
+      "num_zipcodes_cliente": {
+        "tipo": "discreta",
+        "psi": 0.0001320956997255605,
+        "ks_statistic": 0.0009199999999999998,
+        "ks_pvalue": 1.0,
+        "mean_baseline": 0.99308,
+        "mean_production": 0.994,
+        "mean_change_pct": 0.09264107624763684,
+        "median_baseline": 1.0,
+        "median_production": 1.0,
+        "median_change_pct": 0.0
+      }
+    },
+    "alertas": [
+      "age: PSI=3.377"
+    ],
+    "ignoradas": {
+      "mesma_localizacao": "constante no treino"
+    }
+  },
+  "prediction_drift": {
+    "mean_proba_baseline": 0.012078970615383313,
+    "mean_proba_production": 0.005415176008956424,
+    "mean_proba_change_pct": 55.16856376767848,
+    "fraud_rate_baseline": 0.008912918266016976,
+    "fraud_rate_production": 0.004,
+    "fraud_rate_change_pct": 55.121320136273965,
+    "diagnostico": {
+      "distribuicao": {
+        "p10": 5.988921671839156e-05,
+        "p25": 7.171499149469656e-05,
+        "p50": 7.456188800309522e-05,
+        "p75": 0.0001222351001068,
+        "p90": 0.004800399056098766,
+        "p95": 0.010563816786127576,
+        "p99": 0.02954919144336819
+      },
+      "faixas_risco": {
+        "Baixo risco (< 0.1)": 498,
+        "Risco moderado (0.1-0.3)": 0,
+        "Risco alto (0.3-0.7)": 0,
+        "Risco cr\u00edtico (\u2265 0.7)": 2
+      },
+      "features_suspeitas": []
+    }
+  },
+  "operational_performance": {
+    "latency": {
+      "mean": 112.26048000000002,
+      "p50": 106.655,
+      "p95": 155.0434999999999,
+      "p99": 205.40189999999996,
+      "max": 240.91
+    },
+    "volume": {
+      "total_predictions": 500,
+      "predictions_per_day": 500.0
+    }
+  },
+  "summary": {
+    "critical_alerts": 1,
+    "warnings": 1
+  }
+}

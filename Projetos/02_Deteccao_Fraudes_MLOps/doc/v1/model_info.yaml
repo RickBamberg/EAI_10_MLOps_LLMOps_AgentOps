@@ -1,0 +1,55 @@
+model:
+  name: fraud_detection
+  version: v1
+  status: encerrada (ver closure.md)
+  algorithm: RandomForestClassifier
+  class_weight: balanced
+  objective: Classificação binária (fraude / não fraude)
+  train_date: "2026-01 (dia não registrado)"
+
+data:
+  dataset: BankSim
+  data_version: v1
+  rows: 594643
+  fraud_rows: 7200
+  split: stratified
+  test_size: 0.3
+  random_state: 42
+
+features:
+  count: 24
+  source: src/features/v1/
+  kind: agregadas por cliente, tempo (step) e merchant, calculadas sobre o dataset inteiro
+  warning: usam o histórico futuro do cliente; não têm equivalente em produção
+
+training:
+  command: python -m src.models.v1.build_artifacts
+  threshold: 0.5
+  scaler: scaler.pkl persistido (src/models/v1/scaler.py); o Random Forest não usa escala
+
+metrics:            # limiar 0,5, conjunto de teste da v1
+  roc_auc: 0.998
+  precision_fraud: 0.725
+  recall_fraud: 0.875
+  f1_fraud: 0.793
+
+artifacts:
+  path: artifacts/model_v1/
+  files: [model.pkl, scaler.pkl, encoders.pkl, features.pkl]
+
+serving:
+  mode: batch
+  command: python -m src.inference.v1.predict in.csv out.csv
+  api: não há (decisão)
+  monitoring: não há (decisão)
+
+notes:
+  - Leakage removido.
+  - Features agregadas por cliente, tempo e merchant.
+  - O modelo Gradient Boosting apresentou melhor F1-score e precisão.
+    Apesar de tempo de inferência maior que o Random Forest, o tempo médio
+    permaneceu dentro do SLA esperado para processamento batch.
+  - Os artefatos do modelo e do scaler foram persistidos e validados,
+    garantindo reprodutibilidade da versão v1.
+  - Não comparável em produção com v2 e v3 pelas features que enxergam o futuro
+    do cliente e pelo limiar 0,5 favorecido por class_weight balanced.

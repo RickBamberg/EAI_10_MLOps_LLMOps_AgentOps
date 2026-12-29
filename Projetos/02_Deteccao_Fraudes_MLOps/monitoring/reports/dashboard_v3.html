@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor de Modelo v3 - Detecção de Fraude</title>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+    min-height: 100vh;
+}
+.container { max-width: 1400px; margin: 0 auto; }
+.header {
+    background: white; padding: 30px; border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); margin-bottom: 20px;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.header h1 { font-size: 2em; color: #333; }
+.version {
+    display: inline-block; background: #667eea; color: white; border-radius: 8px;
+    padding: 2px 10px; font-size: 0.5em; vertical-align: middle; margin-left: 8px;
+}
+.status-badge {
+    padding: 15px 30px; border-radius: 50px; font-size: 1.5em; font-weight: bold;
+}
+.grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px; margin-bottom: 20px;
+}
+.card {
+    background: white; padding: 25px; border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); margin-bottom: 20px;
+}
+.grid .card { margin-bottom: 0; }
+.card h2 {
+    color: #333; margin-bottom: 15px; font-size: 1.3em;
+    border-bottom: 3px solid #667eea; padding-bottom: 10px;
+}
+.metric {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 15px; margin: 10px 0; background: #f8f9fa; border-radius: 10px;
+    border-left: 5px solid #667eea;
+}
+.metric-label { font-weight: 500; color: #666; }
+.metric-value { font-size: 1.5em; font-weight: bold; color: #333; }
+.feature-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+.feature-table th {
+    background: #667eea; color: white; padding: 12px; text-align: left; font-weight: 600;
+}
+.feature-table td { padding: 12px; border-bottom: 1px solid #eee; }
+.feature-table tr:hover { background: #f8f9fa; }
+.alert-box {
+    background: #fff3cd; border-left: 5px solid #fd7e14;
+    padding: 15px; border-radius: 10px; margin: 15px 0;
+}
+.danger-box {
+    background: #f8d7da; border-left: 5px solid #dc3545;
+    padding: 15px; border-radius: 10px; margin: 15px 0;
+}
+.success-box {
+    background: #d4edda; border-left: 5px solid #28a745;
+    padding: 15px; border-radius: 10px; margin: 15px 0;
+}
+.info-box {
+    background: #e7f1ff; border-left: 5px solid #667eea;
+    padding: 15px; border-radius: 10px; margin: 15px 0;
+}
+.info-text { color: #666; font-size: 0.9em; margin-top: 10px; font-style: italic; }
+.timestamp { text-align: center; color: white; margin-top: 20px; font-size: 0.9em; }
+h3.sub { color: #667eea; margin: 20px 0 10px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div>
+            <h1>🛡️ Monitor de Modelo - Detecção de Fraude<span class="version">v3</span></h1>
+            <p style="color: #666; margin-top: 10px;">Análise dos últimos 1 dia(s)</p>
+        </div>
+        <div class="status-badge" style="background: #fff3cd; color: #fd7e14; border: 3px solid #fd7e14;">⚠️ ATENÇÃO</div>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h2>📊 Resumo</h2>
+            <div class="metric"><span class="metric-label">Alertas críticos (PSI)</span>
+                <span class="metric-value" style="color: #dc3545">1</span></div>
+            <div class="metric"><span class="metric-label">Avisos</span>
+                <span class="metric-value" style="color: #28a745">0</span></div>
+            <div class="metric"><span class="metric-label">Features monitoradas</span>
+                <span class="metric-value">11</span></div>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Predições do Modelo</h2>
+            <div class="metric"><span class="metric-label">Prob. média de fraude</span>
+                <span class="metric-value">0.97%</span></div>
+            <div class="info-text">Baseline: 1.21% | Mudança: -19.4% | <strong>Limite: variação &lt; 50%</strong></div>
+            <div class="metric"><span class="metric-label">Taxa de fraude predita</span>
+                <span class="metric-value">0.63%</span></div>
+            <div class="info-text">Baseline: 0.90% | Mudança: -30.3%</div>
+        </div>
+
+        <div class="card">
+            <h2>⚡ Performance</h2>
+            <div class="metric"><span class="metric-label">Latência mediana</span>
+                <span class="metric-value">97.0ms</span></div>
+            <div class="info-text">P95: 148.4ms | Máx: 430.0ms | <strong>Limite: P95 &lt; 1000ms</strong></div>
+            <div class="metric"><span class="metric-label">Volume</span>
+                <span class="metric-value">2.714</span></div>
+            <div class="info-text">~2.714 predições/dia</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📈 Qualidade dos Dados (Data Drift)</h2>
+<div class="alert-box"><strong>⚠️ Atenção:</strong> o PSI crítico está só em atributos do cliente (age), que oscilam quando há poucos clientes na janela. As features da transação estão estáveis.</div>
+        <table class="feature-table">
+            <thead><tr>
+                <th>Status</th><th>Feature</th><th>PSI</th><th>Limite</th><th>Δ mediana</th>
+            </tr></thead>
+            <tbody>
+                <tr>
+                    <td style="font-size: 1.5em;">🚨</td>
+                    <td><strong>age</strong></td>
+                    <td>0.839</td>
+                    <td style="color: #dc3545; font-weight: bold;">&lt; 0.25</td>
+                    <td>+0.0%</td>
+                </tr>
+                <tr>
+                    <td style="font-size: 1.5em;">✅</td>
+                    <td><strong>gender_encoded</strong></td>
+                    <td>0.008</td>
+                    <td style="color: #28a745;">&lt; 0.1</td>
+                    <td>+0.0%</td>
+                </tr>
+                <tr>
+                    <td style="font-size: 1.5em;">✅</td>
+                    <td><strong>category_encoded</strong></td>
+                    <td>0.007</td>
+                    <td style="color: #28a745;">&lt; 0.1</td>
+                    <td>+0.0%</td>
+                </tr>
+                <tr>
+                    <td style="font-size: 1.5em;">✅</td>
+                    <td><strong>valor_relativo_cliente</strong></td>
+                    <td>0.004</td>
+                    <td style="color: #28a745;">&lt; 0.1</td>
+                    <td>+3.8%</td>
+                </tr>
+                <tr>
+                    <td style="font-size: 1.5em;">✅</td>
+                    <td><strong>amount_media_5steps</strong></td>
+                    <td>0.004</td>
+                    <td style="color: #28a745;">&lt; 0.1</td>
+                    <td>-0.7%</td>
+                </tr>
+                <tr>
+                    <td style="font-size: 1.5em;">✅</td>
+                    <td><strong>amount</strong></td>
+                    <td>0.002</td>
+                    <td style="color: #28a745;">&lt; 0.1</td>
+                    <td>-1.0%</td>
+                </tr>
+                <tr>
+                    <td style="font-size: 1.5em;">✅</td>
+                    <td><strong>qtd_transacoes</strong></td>
+                    <td>0.001</td>
+                    <td style="color: #28a745;">&lt; 0.1</td>
+                    <td>0 → 0</td>
+                </tr>
+                <tr>
+                    <td style="font-size: 1.5em;">✅</td>
+                    <td><strong>alert_valor</strong></td>
+                    <td>0.000</td>
+                    <td style="color: #28a745;">&lt; 0.1</td>
+                    <td>0 → 0</td>
+                </tr>
+                <tr>
+                    <td style="font-size: 1.5em;">✅</td>
+                    <td><strong>primeira_tx_merchant</strong></td>
+                    <td>0.000</td>
+                    <td style="color: #28a745;">&lt; 0.1</td>
+                    <td>0 → 0</td>
+                </tr>
+                <tr>
+                    <td style="font-size: 1.5em;">✅</td>
+                    <td><strong>alert_freq</strong></td>
+                    <td>0.000</td>
+                    <td style="color: #28a745;">&lt; 0.1</td>
+                    <td>0 → 0</td>
+                </tr>
+                <tr>
+                    <td style="font-size: 1.5em;">✅</td>
+                    <td><strong>num_zipcodes_cliente</strong></td>
+                    <td>0.000</td>
+                    <td style="color: #28a745;">&lt; 0.1</td>
+                    <td>+0.0%</td>
+                </tr>
+            </tbody>
+        </table>
+<div class="info-text">Ignoradas: mesma_localizacao (constante no treino)</div>
+        <div class="info-text" style="margin-top: 20px;">
+            <strong>PSI (Population Stability Index):</strong> mede o quanto a distribuição dos dados mudou.<br>
+            • PSI &lt; 0.1: sem mudança significativa ✅<br>
+            • PSI 0.1-0.25: mudança moderada ⚠️<br>
+            • PSI &gt; 0.25: mudança significativa 🚨<br>
+            A coluna Δ mediana usa a mediana porque a média é distorcida por outliers
+            (ex.: valor_relativo_cliente na 1ª transação do cliente).
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>💡 O que isso significa?</h2>
+        <h3 class="sub">🎯 Como está o modelo?</h3>
+<p style="line-height: 1.6;"><strong style="color: #fd7e14;">⚠️ Alerta provavelmente causado pela amostra.</strong><br><br>
+                Só atributos do cliente (como idade) mudaram, o que é comum com poucos clientes na janela.
+                Repita a análise com mais tráfego antes de concluir que algo mudou.</p>
+        <h3 class="sub">📊 Estatísticas</h3>
+        <ul style="line-height: 2; color: #666;">
+            <li>De cada <strong>1000 transações</strong>, o modelo prevê <strong>6.3 fraudes</strong></li>
+            <li>O modelo responde em mediana em <strong>97 milissegundos</strong></li>
+            <li>Foram analisadas <strong>2.714 transações</strong> nos últimos 1 dia(s)</li>
+        </ul>
+
+        <h3 class="sub">🔄 Próximos Passos</h3>
+        <ul style="line-height: 2; color: #666;">
+            <li>⚠️ Gere mais tráfego e rode o monitor de novo antes de agir</li>
+            <li>📧 Compartilhe este relatório com a equipe técnica</li>
+        </ul>
+    </div>
+
+    <div class="timestamp">
+        Relatório gerado em 21/12/2026 às 17:21:17
+    </div>
+</div>
+</body>
+</html>
