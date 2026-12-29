@@ -1,0 +1,48 @@
+03_Sistema_Recomendacao_MLOps/
+├── .gitignore
+├── AGENT_CONTEXT.md
+├── README.md
+├── requirements.txt
+├── mlflow.db
+├── api/
+│   ├── app.py
+│   ├── v1/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   └── main_api.py
+│   ├── v2/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   └── main_api.py
+│   └── v3/
+│       ├── __init__.py
+│       ├── main.py
+│       └── main_api.py
+├── core/
+│   ├── data_loader.py
+│   └── schemas.py
+├── dashboard/
+│   └── app.py
+├── data/
+│   ├── .gitkeep
+│   ├── DBVendas.db
+│   └── DBVendas.sql.sqbpro
+├── docker/
+│   └── Dockerfile
+├── llm/
+│   ├── deepseek_client.py
+│   └── explainer.py
+├── mlflow_tracking/
+│   └── train.py
+├── models/
+│   ├── v1_popularity.py
+│   ├── v2_collaborative.py
+│   └── v3_hybrid.py
+├── monitoring/
+│   └── drift.py
+├── notebooks/
+│   ├── 01_exploracao_esparsidade.py
+│   ├── 02_diagnostico_v2.py
+│   └── 03_teste_estrutura_dados.py
+└── scripts/
+    └── comparar_versoes.py

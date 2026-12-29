@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+# pyarrow (não necessário - fonte agora é sqlite via stdlib)
+pydantic
+mlflow
+streamlit
+implicit
+scikit-learn
+openpyxl
+requests
+scipy
+
+# shared/llm_factory (EAI_10)
+openai
+python-dotenv
