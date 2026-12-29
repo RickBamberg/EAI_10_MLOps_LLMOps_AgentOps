@@ -1,0 +1,18 @@
+# Ambiente completo: API, monitor, treino, dashboards, camada LLM e ferramentas.
+# Instalação: pip install -r requirements-dev.txt
+-r requirements.txt
+
+# Treino
+mlflow>=3.0
+matplotlib>=3.8.4
+
+# Dashboards
+streamlit>=1.36.0
+altair>=5.5.0
+
+# Camada LLM
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# gerar_trafego e chamadas à API
+requests>=2.31

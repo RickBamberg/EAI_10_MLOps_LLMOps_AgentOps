@@ -1,0 +1,214 @@
+02_Deteccao_Fraudes_MLOps
+├── artifacts\
+│   ├── model_v1\
+│   │   ├── closure.md
+│   │   ├── encoders.pkl
+│   │   ├── features.pkl
+│   │   ├── model.pkl
+│   │   ├── model_info.yaml
+│   │   └── scaler.pkl
+│   ├── model_v2\
+│   │   ├── closure.md
+│   │   ├── confusion_matrix.png
+│   │   ├── encoders_v2.pkl
+│   │   ├── model_info.yaml
+│   │   ├── model_v2.pkl
+│   │   └── reference_features_v2.csv
+│   └── model_v3\
+│       ├── closure.md
+│       ├── encoders_v3.pkl
+│       ├── model_info.yaml
+│       ├── model_v3.pkl
+│       └── reference_features_v3.csv
+├── data\
+│   ├── inference\
+│   │   └── v1\
+│   │       ├── input_sample.csv
+│   │       ├── output_predictions.csv
+│   │       └── output_sample.csv
+│   ├── raw\
+│   │   ├── v1\
+│   │   │   ├── bs140513_032310.csv
+│   │   │   ├── metadata.yaml
+│   │   │   └── stats.yaml
+│   │   └── v2\
+│   │       ├── bs140513_032310_v2.csv
+│   │       ├── metadata.yaml
+│   │       └── stats.yaml
+│   └── temp\
+│       ├── sample_data.csv
+│       └── scaler.pkl
+├── doc\
+│   ├── v1\
+│   │   ├── Dashboard_Fraudes.png
+│   │   └── Relatorio_Fraudes_20251227.csv
+│   └── v2\
+│       └── desalinhamento_treino_vs_api.json
+├── legacy\
+│   ├── api_v1\
+│   │   ├── main.py
+│   │   ├── model_loader.py
+│   │   └── schemas.py
+│   ├── baseline\
+│   │   └── baseline_stats.json
+│   ├── config\
+│   │   └── config_cl.py
+│   ├── dashboards\
+│   │   ├── dashboard_enhanced.py
+│   │   ├── streamlit_app.py
+│   │   └── visualize_drift.py
+│   ├── models_v2\
+│   │   ├── build_artifacts.py
+│   │   ├── evaluate.py
+│   │   ├── pipeline.py
+│   │   └── scaler.py
+│   ├── monitoring\
+│   │   ├── alerting.py
+│   │   ├── drift_analysis.py
+│   │   ├── feature_engine.py
+│   │   ├── monitor_drift.py
+│   │   ├── monitor_runner.py
+│   │   ├── monitor_v2.py
+│   │   ├── monitor_v3.py
+│   │   └── monitor_v4.py
+│   ├── utils\
+│   │   ├── analyze_model_patterns.py
+│   │   ├── Build_artf.ipynb
+│   │   ├── Build_artf1.ipynb
+│   │   ├── check_queue.py
+│   │   ├── check_train_v2_errors.py
+│   │   ├── features_config.py
+│   │   ├── force_llm_test.py
+│   │   ├── generate_historical_data.py
+│   │   ├── llm_worker_deepseek.py
+│   │   ├── simulate_fraud.py
+│   │   ├── simulate_requests.py
+│   │   ├── simulate_requests_v1_random.py
+│   │   ├── simulate_requests_v2_drift.py
+│   │   ├── test_api_error.py
+│   │   ├── test_curl.sh
+│   │   ├── test_deepseek_trigger.py
+│   │   ├── test_final.py
+│   │   ├── test_simple.py
+│   │   ├── view_deepseek_insights.py
+│   │   └── view_insights.py
+│   ├── monitor.py
+│   └── train_v2.py
+├── mlruns\
+├── monitoring\
+│   ├── baseline\
+│   │   ├── baseline_v2.json
+│   │   └── baseline_v3.json
+│   ├── dashboard\
+│   │   ├── dashboard_app.py
+│   │   └── generate_dashboard.py
+│   ├── logs\
+│   │   ├── .gitkeep
+│   │   ├── llm_insights.json
+│   │   ├── llm_queue.json
+│   │   ├── prediction_log.csv
+│   │   ├── prediction_log_20261002_172034.csv
+│   │   ├── prediction_log_20261002_172727.csv
+│   │   ├── prediction_log_20261002_173929.csv
+│   │   ├── prediction_log_20261005_100410.csv
+│   │   ├── prediction_log_20261005_110345.csv
+│   │   ├── prediction_log_antigo.csv
+│   │   └── processed_llm_ids.txt
+│   ├── reports\
+│   │   ├── charts\
+│   │   ├── v2\
+│   │   │   ├── .gitkeep
+│   │   │   ├── drift_report_20261002_170511.json
+│   │   │   ├── drift_report_20261002_183327.json
+│   │   │   └── drift_report_20261005_111315.json
+│   │   ├── .gitkeep
+│   │   ├── dashboard_v3.html
+│   │   ├── drift_report_20261002_172547.json
+│   │   ├── drift_report_20261002_173104.json
+│   │   ├── drift_report_20261005_100850.json
+│   │   ├── drift_report_20261005_110837.json
+│   │   ├── drift_report_20261006_081515.json
+│   │   ├── drift_report_20261007_064725.json
+│   │   ├── drift_report_20261007_065357.json
+│   │   └── drift_report_20261007_200337.json
+│   ├── __init__.py
+│   ├── drift_decision.md
+│   ├── features_config.py
+│   ├── monitor.py
+│   ├── online_features.py
+│   ├── psi.py
+│   └── state_manager.py
+├── notebooks\
+│   ├── bs140513_032310.csv
+│   ├── Dashboard_Fraudes.png
+│   ├── fraud_detection_banksim_MLOps.ipynb
+│   ├── Relatorio_Fraudes_20260109.csv
+│   ├── Relatorio_Fraudes_20260929_1158.xlsx
+│   └── relatorio_para_auditoria.ipynb
+├── src\
+│   ├── api\
+│   │   ├── v2\
+│   │   │   ├── main.py
+│   │   │   ├── model_loader.py
+│   │   │   └── schemas.py
+│   │   └── v3\
+│   │       ├── main.py
+│   │       ├── model_loader.py
+│   │       └── schemas.py
+│   ├── config\
+│   │   └── model.yaml
+│   ├── data\
+│   │   └── load_data.py
+│   ├── eda\
+│   │   └── eda_basic.py
+│   ├── features\
+│   │   ├── v1\
+│   │   │   ├── build_features.py
+│   │   │   ├── customer_features.py
+│   │   │   ├── feature_pipeline.py
+│   │   │   ├── features.yaml
+│   │   │   ├── local_features.py
+│   │   │   ├── merchant_features.py
+│   │   │   └── step_features.py
+│   │   └── v2\
+│   │       ├── build_features.py
+│   │       └── build_features_api.py
+│   ├── inference\
+│   │   ├── v1\
+│   │   │   └── predict.py
+│   │   └── v2\
+│   │       └── predict.py
+│   ├── llm\
+│   │   ├── __init__.py
+│   │   ├── dashboard.py
+│   │   ├── deepseek_client.py
+│   │   ├── llm_queue.py
+│   │   └── llm_worker.py
+│   ├── models\
+│   │   ├── v1\
+│   │   │   ├── base_model.py
+│   │   │   ├── build_artifacts.py
+│   │   │   ├── evaluate.py
+│   │   │   ├── pipeline.py
+│   │   │   ├── scaler.py
+│   │   │   ├── train_gb.py
+│   │   │   ├── train_lr.py
+│   │   │   └── train_rf.py
+│   │   └── v2\
+│   │       └── train.py
+│   └── training\
+│       └── train_v3.py
+├── utils\
+│   ├── experimento_desalinhamento_v2.py
+│   ├── gerar_trafego.py
+│   └── test_replay_v3.py
+├── .dockerignore
+├── .gitignore
+├── AGENT_CONTEXT.md
+├── buscar_strings.ps1
+├── Dockerfile
+├── estrutura.txt
+├── README.md
+├── requirements.txt
+├── requirements-dev.txt
+└── roadmap.md
